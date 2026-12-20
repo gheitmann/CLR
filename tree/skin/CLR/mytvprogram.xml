@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
 <window>
 	<id>748</id>
@@ -133,7 +133,7 @@
 
 		<control clrtype="Menu">
 			<description>Menu Button 3</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>5</id>
 			<posX>750</posX>
 			<posY>68</posY>

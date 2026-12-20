@@ -8,9 +8,9 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `CLR-1.1.0.999-MP139.mpe1`, 33,992,895 bytes, 1,554 files |
+| Package | `CLR-1.1.1.0-MP139.mpe1`, 33,993,504 bytes, 1,554 files |
 | Extension GUID | `792449bb-88b9-4cd7-87fc-a303b3f24bdc` |
-| SHA-256 | `49500fea1f41fd356ab70dca613660f3f3f985e302e1dc504949f57989baaf3d` |
+| SHA-256 | `26d2331cd774f80c2e522fb61b9b8beaefbbc92861fd37fca335eda032cac13b` |
 | Version | 1.1.0.999 |
 | Source | Original CLR 1.1.0.0 package (link_id=20) |
 | Static audit | 315 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts |
@@ -31,9 +31,12 @@ window skins.
 - Legacy bundled plugins (FanartHandler, XFactorMusicInfo, SkinTranslations)
   and `CLRMenuEditor.exe` are omitted; existing 1.39 installations are used.
 
+- Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
+  (unknown control in 1.39).
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`CLR-1.1.0.999-MP139.mpe1`, then select **CLR** in the skin settings.
+`CLR-1.1.1.0-MP139.mpe1`, then select **CLR** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

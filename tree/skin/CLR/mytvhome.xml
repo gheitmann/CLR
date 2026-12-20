@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>1</id>
 	<defaultcontrol>2</defaultcontrol>
@@ -92,7 +92,7 @@
 			</control>
 			<control>
 				<description>TV On/Off button</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>8</id>
 				<width>253</width>
 				<font>font12</font>
@@ -106,7 +106,7 @@
 			</control>
 			<control>
 				<description>Timeshifting On/Off button</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>9</id>
 				<width>253</width>
 				<font>font12</font>

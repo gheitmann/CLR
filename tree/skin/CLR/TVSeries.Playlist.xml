@@ -198,7 +198,7 @@
 
 		<control clrtype="Menu">
 			<description>Menu Button 2</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>30</id>
 			<posX>422</posX>
 			<posY>68</posY>
@@ -225,7 +225,7 @@
 		</control>
 		<control clrtype="Menu">
 			<description>Menu Button 3</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>40</id>
 			<posX>600</posX>
 			<posY>68</posY>
