@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+				<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+				<id>50</id>
+				<control>
+					<description>listcontrol</description>
+					<type>listcontrol</type>
+					<id>50</id>
+					<posY>116</posY>
+					<posX>866</posX>
+					<height>395</height>
+					<width>400</width>	
+					<textureHeight>50</textureHeight>
+					<font>font14</font>
+					<font2>font12</font2>		  
+					<font3>font12</font3>	
+					<IconXOff>12</IconXOff>
+					<IconYOff>4</IconYOff>
+					<itemWidth>44</itemWidth>
+					<itemHeight>44</itemHeight>
+					<unfocusedAlpha>200</unfocusedAlpha>
+					<dimColor>0x99ffffff</dimColor>		  
+					<spinPosX>950</spinPosX>
+					<spinPosY>700</spinPosY>
+					<textXOff>22</textXOff>
+					<textYOff>0</textYOff>
+					<textXOff2>130</textXOff2>
+					<textYOff2>20</textYOff2>	
+					<textXOff3>600</textXOff3>
+					<textYOff3>0</textYOff3>		  
+					<spinAlign>Right</spinAlign>
+					<spinColor>ffcccccc</spinColor>
+					<spinCanFocus>yes</spinCanFocus>
+					<textcolor>ffffffff</textcolor>
+					<selectedColor>ffffffff</selectedColor>
+					<spinPosX>1170</spinPosX>
+					<spinPosY>487</spinPosY>
+					<spinAlign>Right</spinAlign>
+					<spinColor>ffffffff</spinColor>	
+					<spinWidth>30</spinWidth>
+					<spinHeight>30</spinHeight>
+					<onright>2</onright>
+					<onup>2</onup>
+					<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->	
+					<unfocusedAlpha>250</unfocusedAlpha>
+					<dimColor>ffffffff</dimColor>
+					<textcolor>ffffffff</textcolor>
+					<selectedColor>ffE5F5FF</selectedColor>	
+					<shadedColor>ffffffff</shadedColor>
+					<playedColor>ffffffff</playedColor>
+					<textcolor2>ffffffff</textcolor2>
+					<textcolor3>ffffffff</textcolor3>
+					<colordiffuse>ffffffff</colordiffuse>			  
+					<textureUp>arrow_round_right_nofocus.png</textureUp>
+					<textureDown>arrow_round_left_nofocus.png</textureDown>
+					<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+					<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+					<textureFocus>playlist_sub_focus.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>		
+				</control>
+			</control>
+		</control>
+
+
+
+	</controls>
+</window>

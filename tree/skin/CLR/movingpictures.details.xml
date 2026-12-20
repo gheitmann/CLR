@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the details view
+-->
+<window>
+	<allowoverlay>no</allowoverlay>  
+	<disabletopbar>yes</disabletopbar>
+	<define>#windowheader:Moving Pictures</define>
+	<controls>
+
+		<control>
+			<description>PLAY Button</description>
+			<type>button</type>
+			<id>6</id>
+			<label>-</label>
+			<posX>1100</posX>
+			<posY>1</posY>     
+			<height>10</height>
+			<textYOff>0</textYOff>		
+			<onup>6</onup>
+			<ondown>6</ondown>
+			<onleft>6</onleft>
+			<onright>6</onright>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+		</control>
+
+		<control>
+			<description>Movie Backdrop</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.mini.logo.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>	
+
+
+		<!-- ****************** GENERAL ************************ -->
+		<control>
+			<description>Title Label shadow</description>
+			<type>label</type>
+			<posX>11</posX>
+			<posY>554</posY>
+			<width>840</width>
+			<font>font22</font>
+			<textcolor>FF333333</textcolor>  
+			<label>#MovingPictures.SelectedMovie.title (#MovingPictures.SelectedMovie.year)</label>	  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>		
+
+		<control>
+			<description>Title Label</description>
+			<type>label</type>
+			<posX>10</posX>
+			<posY>553</posY>
+			<width>840</width>
+			<font>font22</font>
+			<textcolor>ffffffff</textcolor>  
+			<label>#MovingPictures.SelectedMovie.title (#MovingPictures.SelectedMovie.year)</label>	  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>			
+
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>592</posY>
+			<textureWidth>25</textureWidth>
+			<textureHeight>25</textureHeight>
+			<subitems>
+				<subitem>star_empty.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>      
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>624</posY>
+			<width>1260</width>
+			<height>92</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<font>font14</font>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>	
+
+		<!-- MediaInfo Logos (Details View)-->
+		<control>
+			<description>Video Codecs</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>885</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoCodecs\#MovingPictures.LocalMedia.videocodec.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>	
+		<control>
+			<description>Video Resolutions</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>943</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoresolution.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Video AspectRatio</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1001</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>	
+		<control>
+			<description>Audio Codecs</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1059</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\AudioCodecs\#MovingPictures.LocalMedia.audiocodec.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Audio Channels</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1117</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\AudioChannels\#MovingPictures.LocalMedia.audiochannels.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>	
+		<control>
+			<description>Subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1175</posX>
+			<posY>556</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+
+
+
+
+	</controls>
+</window>

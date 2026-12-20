@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>12</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label:100012</define>
+	<define>#header.hover:hover_settings.png</define>
+	<define>#defaultcontrol:2</define>
+	<define>#defaultcontrol.onright:9995</define>
+	<controls>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.solid.png</texture>
+		</control>
+
+		<import>common.settings.xml</import>
+		<import>common.time.xml</import>
+
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>120</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>		
+			<visible>control.hasfocus(2)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>120</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(2)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>162</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(3)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>162</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(3)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>204</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(4)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>204</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(4)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>270</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(5)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>270</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(5)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>312</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(6)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>312</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(6)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>354</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(7)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>354</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(7)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>394</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(8)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>394</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(8)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturefo">
+			<type>image</type>
+			<posY>434</posY>
+			<posX>20</posX>
+			<texture>list_background_focus.png</texture>
+			<visible>control.hasfocus(9)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaintexturenf">
+			<type>image</type>
+			<posY>434</posY>
+			<posX>20</posX>
+			<texture>list_background_nofocus.png</texture>
+			<visible>!control.hasfocus(9)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+
+		<control>
+			<description>Speed label</description>
+			<type>label</type>
+			<id>100</id>
+			<posX>20</posX>
+			<posY>129</posY>
+			<label>224</label>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control>
+			<description>Speedselect</description>
+			<type>spincontrol</type>
+			<id>2</id>
+			<posX>454</posX>
+			<posY>134</posY>
+			<onup>17</onup>
+			<ondown>3</ondown>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<buddycontrolid>100</buddycontrolid>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control>
+			<description>Transition time label</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>20</posX>
+			<posY>171</posY>
+			<label>225</label>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control>
+			<description>transition select </description>
+			<type>spincontrol</type>
+			<id>3</id>
+			<posX>454</posX>
+			<posY>176</posY>
+			<onup>2</onup>
+			<ondown>4</ondown>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<buddycontrolid>101</buddycontrolid>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control>
+			<description>ken burns speed label</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>20</posX>
+			<posY>213</posY>
+			<label>13011</label>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+		<control>
+			<description>ken burns speed select </description>
+			<type>spincontrol</type>
+			<id>4</id>
+			<posX>454</posX>
+			<posY>218</posY>
+			<onup>3</onup>
+			<ondown>5</ondown>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<buddycontrolid>102</buddycontrolid>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+
+		<control Style="settingsmaincheckmark">
+			<description>X-fade transitions</description>
+			<type>checkmark</type>
+			<id>5</id>
+			<posY>278</posY>
+			<posX>20</posX>
+			<label>13010</label>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<onup>4</onup>
+			<ondown>6</ondown>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaincheckmark">
+			<description>Ken Buns transitions</description>
+			<type>checkmark</type>
+			<id>6</id>
+			<posX>20</posX>
+			<posY>320</posY>
+			<label>13008</label>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<onup>5</onup>
+			<ondown>7</ondown>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaincheckmark">
+			<description>Random transitions</description>
+			<type>checkmark</type>
+			<id>7</id>
+			<posX>20</posX>
+			<posY>362</posY>
+			<label>13009</label>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<onup>6</onup>
+			<ondown>8</ondown>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+
+		<control Style="settingsmaincheckmark">
+			<description>Repeat/loop slideshows</description>
+			<type>checkmark</type>
+			<id>8</id>
+			<posX>20</posX>
+			<posY>402</posY>
+			<label>6020</label>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<onup>7</onup>
+			<ondown>9</ondown>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+		<control Style="settingsmaincheckmark">
+			<description>Auto shuffle slideshow</description>
+			<type>checkmark</type>
+			<id>9</id>
+			<posX>20</posX>
+			<posY>442</posY>
+			<label>6021</label>
+			<onleft>#defaultcontrol.onright</onleft>
+			<onright>#defaultcontrol.onright</onright>
+			<onup>8</onup>
+			<ondown>9</ondown>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>
+	</controls>
+</window>

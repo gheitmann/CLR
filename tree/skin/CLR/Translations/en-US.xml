@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+
+<strings>
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="AlbumInformation">Album Information</string>
+	<string Field="ArtistInfo">Artist Information</string>
+	<string Field="AudioMenu">Audio Menu</string>
+
+
+	<!-- B -->
+	<string Field="Bookmarks">Bookmarks</string>
+
+	<!-- C -->
+
+	<!-- D -->
+	<string Field="Details">Details</string>
+	<string Field="Director">Director</string>
+
+	<!-- E -->
+	<string Field="EpisodeDetails">Episode Details</string>
+	<string Field="Extensions">Extensions</string>
+
+
+	<!-- F -->
+	<string Field="FirstAired">First Aired</string>
+	
+	<!-- G -->
+	<string Field="Genre">Genre</string>
+
+	<!-- H -->
+	<string Field="Home">Home</string>
+
+
+	<!-- I -->
+
+	<!-- L -->
+	<string Field="Lyrics">Lyrics</string>
+	
+	<!-- M -->
+	<string Field="MovieDetails">Movie Details</string>
+	<string Field="MovieLibrary">Movie Library</string>	
+	<string Field="MusicDetails">Music Details</string>	
+	<string Field="MusicLibrary">Music Library</string>	
+	<string Field="MusicNowPlaying">Music Now Playing</string>
+	<string Field="MusicPlaylist">Music Playlist</string>
+	<string Field="MusicSearch">Music Search</string>
+	<string Field="MusicSearchDetails">Music Search Details</string>
+	<string Field="MusicSettings">Music Settings</string>
+
+	<!-- N -->
+	<string Field="NewEpisodes">Only new episodes</string>
+	<!-- O -->
+
+	<!-- P -->
+	<string Field="PictureLibrary">Picture Library</string>
+	<string Field="Plugins">Plugins</string>
+	<string Field="PressUp">Press Up to view more details.</string>
+	<string Field="ProgramInfo">Program Info</string>
+	
+	<!-- R -->	
+	<string Field="Radio">Radio</string>
+	<string Field="RadioGuide">Radio Guide</string>
+	<string Field="RadioGuideSearch">Radio Guide Search</string>
+	<string Field="Rating">Rating</string>
+	<string Field="Record">Record</string>
+	<string Field="Results">Results</string>
+	<string Field="Runtime">Runtime</string>
+
+	<!-- S -->
+	<string Field="Search">Search</string>
+	<string Field="SeriesDetails">Series Details</string>
+	<string Field="SeasonDetails">Season Details</string>
+	<string Field="SeriesLibrary">Series Library</string>
+	<string Field="SeriesPlaylist">Series - Playlist</string>
+	<string Field="SlideshowSettings">Slideshow Settings</string>
+	<string Field="Subtitles">Subtitles</string>
+	<string Field="SubtitlesMenu">SUBTITLES MENU</string>
+
+
+	<!-- T -->
+	<string Field="Teletext">Teletext</string>
+	<string Field="Television">Television</string>
+	<string Field="TVGuide">TV Guide</string>
+	<string Field="TVGuideSearch">TV Guide Search</string>
+	<string Field="TVRecordings">TV Recordings</string>
+
+
+	<!-- U -->
+	<string Field="UpcomingRecordings">Upcoming Recordings</string>
+
+	<!-- V -->
+	<string Field="VideoMenu">Video Menu</string>
+	<string Field="VideoSettings">Video Settings</string>
+	<string Field="VideoInfo">Video Information</string>
+
+	<!-- W -->
+	<string Field="WeatherForecast">Weather Forecast</string>
+
+	<!-- Y -->
+	<string Field="Year">Year</string>
+
+</strings>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>4</id>
+	<defaultcontrol>3</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label:5</define>
+	<define>#selecteditem:#highlightedbutton</define>
+	<define>#header.image:settings_logo.png</define>
+	<define>#header.hover:hover_settings.png</define>  
+	<define>#itemcount:-</define>
+	<define>#selecteditem:-</define>
+	<controls>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.solid.png</texture>
+		</control>
+
+		<import>common.settings1.xml</import>    
+		<import>common.time.xml</import>
+
+	</controls>
+</window>

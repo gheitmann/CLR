@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+Contains Music and Video Overlay
+same location everywhere
+-->
+<window>
+	<controls>
+		<!--                                    :: DUMMY / BACKGROUND ::                                    -->
+		<control>
+			<description>dummy (visible when music is playing)</description>
+			<type>label</type>
+			<id>3337</id>
+			<posX>2000</posX>
+			<label>#Play.Current.Artist</label>
+			<visible>Player.HasAudio+player.hasaudio</visible>
+		</control>
+
+		<control>
+			<description>dummy (visible when there is a next track)</description>
+			<type>label</type>
+			<id>3338</id>
+			<posX>2000</posX>
+			<label>#Play.Next.Title</label>
+			<visible>Player.HasAudio+control.hastext(3338)</visible>
+		</control>    	
+
+		<control>
+			<description>dummy (visible when tv is running)</description>
+			<type>label</type>
+			<id>3339</id>
+			<posX>2000</posX>
+			<label>#TV.View.channel</label>
+			<visible>Player.HasVideo+!control.hastext(3337)</visible>
+		</control>	
+
+		<!-- MUSIC******************************************************************************************-->
+		<control>
+			<description>Now Playing Button</description>
+			<type>button</type>
+			<id>991899</id>
+			<posX>611</posX>
+			<posY>0</posY>
+			<width>47</width>
+			<height>18</height>
+			<textureFocus>play.now.button.focus.png</textureFocus>
+			<textureNoFocus>play.now.button.nofocus.png</textureNoFocus>
+			<hyperlink>510</hyperlink>
+			<onup>61700</onup>
+			<ondown>61700</ondown>
+			<onleft>61700</onleft>
+			<onright>61700</onright>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+		
+		<control>
+			<description>Now Playing Button Animation</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>611</posX>
+			<posY>0</posY>
+			<width>47</width>
+			<height>18</height>
+			<texture>play.now.button.back.png</texture>
+			<animation effect="fade" time="450" delay="100" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>		
+		
+		<control>
+			<description>Line separator</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>150</posX>
+			<posY>594</posY>
+			<width>240</width>
+			<height>10</height>
+			<texture>default.line.separator.png</texture>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>		
+
+		<control>
+			<description>Music Thumb Default</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>nothumb.png</texture>      
+			<visible>control.isvisible(3337)+Player.HasAudio+![Control.hasthumb(987896)|Control.hasthumb(987897)]</visible>
+		</control>
+
+		<control>
+			<description>Music Thumb</description>
+			<id>987897</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#Play.Current.ArtistThumb</texture>      
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>		
+
+		<control>
+			<description>Music Thumb</description>
+			<id>987896</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#Play.Current.Thumb</texture>      
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>	
+
+		<control>
+			<description>Frame Music</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>-2</posX>
+			<posY>565</posY>
+			<width>159</width>
+			<height>156</height>
+			<texture>poster_frame_rounder_corners.png</texture>	
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<control>
+			<description>Artist label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>572</posY>
+			<label>#Play.Current.Artist</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>	
+
+		<control>
+			<description>Artist label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>570</posY>
+			<label>#Play.Current.Artist</label>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>	
+
+		<control>
+			<description>Album label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>601</posY>
+			<label>#Play.Current.Album</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>	
+
+		<control>
+			<description>Album label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>600</posY>
+			<label>#Play.Current.Album</label>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>		
+
+		<control>
+			<description>now playing label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>45</height>
+			<posX>158</posX>
+			<posY>641</posY>
+			<label>4540</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font11</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>			
+
+		<control>
+			<description>now playing label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>45</height>
+			<posX>157</posX>
+			<posY>640</posY>
+			<label>4540</label>
+			<align>left</align>
+			<textcolor>ff7F9EB2</textcolor>
+			<font>font11</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>		
+
+		<control>
+			<description>title label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>660</posY>
+			<label>#Play.Current.Title</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font14</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<control>
+			<description>title label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>659</posY>
+			<label>#Play.Current.Title</label>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<font>font14</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<control>
+			<description>Progressbar Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>158</posX>
+			<posY>689</posY>
+			<width>146</width>
+			<height>10</height>
+			<texture>progressback.png</texture>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<control>
+			<description>progress bar</description>
+			<type>progress</type>
+			<id>0</id>
+			<posX>146</posX>
+			<posY>684</posY>
+			<width>172</width>
+			<height>10</height>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<lefttexture>-</lefttexture>
+			<midtexture>progressbar_mid.png</midtexture>
+			<righttexture>-</righttexture>		
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>	
+
+		<control>
+			<description>play time / duration label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>692</posY>
+			<align>left</align>
+			<label>#currentplaytime / #duration</label>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<control>
+			<description>play time / duration label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>691</posY>
+			<align>left</align>
+			<label>#currentplaytime / #duration</label>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<visible>control.isvisible(3337)+Player.HasAudio</visible>
+		</control>
+
+		<!--Radio**********************************************************************************-->	
+		<control>
+			<description>Line separator</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>150</posX>
+			<posY>594</posY>
+			<width>240</width>
+			<height>10</height>
+			<texture>default.line.separator.png</texture>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>		
+
+		<control>
+			<description>Music Thumb Default</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture flipY="true" diffuse="Thumb_Mask.png">nothumb.png</texture>      
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)+![Control.hasthumb(987891)|Control.hasthumb(987892)]</visible>
+		</control>
+
+		<control>
+			<description>Music Thumb</description>
+			<id>987891</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#Play.Current.ArtistThumb</texture>      
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>		
+
+		<control>
+			<description>Music Thumb</description>
+			<id>987892</id>
+			<type>image</type>
+			<posX>8</posX>
+			<posY>571</posY>
+			<width>140</width>
+			<height>140</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#Play.Current.Thumb</texture>      
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>	
+
+		<control>
+			<description>Frame Music</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>-2</posX>
+			<posY>565</posY>
+			<width>159</width>
+			<height>152</height>
+			<texture>poster_frame_rounder_corners.png</texture>	
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>
+
+		<control>
+			<description>Artist label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>220</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>572</posY>
+			<label>#Play.Current.Title</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>	
+
+		<control>
+			<description>Artist label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>570</posY>
+			<label>#Play.Current.Title</label>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>	
+
+		<control>
+			<description>Album label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>158</posX>
+			<posY>601</posY>
+			<label>#currentplaytime</label>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>	
+
+		<control>
+			<description>Album label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>180</width>
+			<height>40</height>
+			<posX>157</posX>
+			<posY>600</posY>
+			<label>#currentplaytime</label>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>		
+
+
+		<!--Video**********************************************************************************-->
+
+		<control>
+			<description>Video Window Button</description>
+			<type>button</type>
+			<id>991799</id>
+			<posX>611</posX>
+			<posY>0</posY>
+			<width>47</width>
+			<height>18</height>
+			<textureFocus>play.now.button.focus.png</textureFocus>
+			<textureNoFocus>play.now.button.nofocus.png</textureNoFocus>
+			<action>18</action>
+			<onup>991899</onup>
+			<ondown>61700</ondown>
+			<onleft>61700</onleft>
+			<onright>61700</onright>
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>		
+		
+		<control>
+			<description>Now Playing Button Animation</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>611</posX>
+			<posY>0</posY>
+			<width>47</width>
+			<height>18</height>
+			<texture>play.now.button.back.png</texture>
+			<animation effect="fade" time="450" delay="100" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>			
+		
+		<control>
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>0</id>
+			<posX>13</posX>
+			<posY>493</posY>
+			<width>300</width>
+			<height>169</height>
+			<textureFocus>-</textureFocus>	 
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>484</posY>
+			<width>368</width>
+			<height>213</height>
+			<texture>episode.frame.png</texture>	  
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>
+
+		<control>
+			<description>Title label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>11</posX>
+			<posY>679</posY>
+			<width>350</width>
+			<height>40</height>
+			<label>#Play.Current.Title</label>
+			<textcolor>FF333333</textcolor>
+			<font>font14</font>
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>	
+
+		<control>
+			<description>Title label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>678</posY>
+			<width>350</width>
+			<height>40</height>
+			<label>#Play.Current.Title</label>
+			<textcolor>ffffffff</textcolor>
+			<font>font14</font>
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>	
+
+		<control>
+			<description>Progressbar Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>12</posX>
+			<posY>710</posY>
+			<width>301</width>
+			<height>10</height>
+			<texture>progressback.png</texture>
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>    
+		</control>
+
+		<control>
+			<description>progress bar</description>
+			<type>progress</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>705</posY>
+			<width>327</width>
+			<height>10</height>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<lefttexture>-</lefttexture>
+			<midtexture>progressbar_mid.png</midtexture>
+			<righttexture>-</righttexture>		
+			<visible>Player.HasVideo+!control.isvisible(3337)+!plugin.isenabled(VideoBackgroundAutoSwitcher)</visible>
+		</control>	
+
+
+	</controls>
+</window>

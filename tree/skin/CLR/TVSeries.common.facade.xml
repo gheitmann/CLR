@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view
+-->
+<window>
+	<allowoverlay>no</allowoverlay>
+	<defaultcontrol>50</defaultcontrol>  
+	<disabletopbar>yes</disabletopbar>
+	<controls>
+		<control>
+			<type>group</type>
+			<id>28</id>
+			<layout>StackLayout</layout>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+			<control>
+				<type>facadeview</type>
+				<id>50</id>
+				<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+				<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+				<control>
+					<description>graphical list (old)</description>
+					<type>listcontrol</type>
+					<subtype>album</subtype>
+					<id>50</id>
+				</control>
+				<control>
+					<description>graphical thumbpanel (series and/or seasons if set)</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<posX>40</posX>
+					<posY>123</posY>
+					<width>1280</width>
+					<height>340</height>
+					<spinPosX>2000</spinPosX>
+					<spinPosY>720</spinPosY>
+					<spinColor>ffcccccc</spinColor> 
+					<textureWidth>300</textureWidth>
+					<textureHeight>55</textureHeight>
+					<itemWidth>300</itemWidth>
+					<itemHeight>55</itemHeight>
+					<thumbWidth>300</thumbWidth>
+					<thumbHeight>55</thumbHeight>
+					<thumbPosX>0</thumbPosX>
+					<thumbPosY>0</thumbPosY>                                                
+					<imageFolderFocus>-</imageFolderFocus>              
+					<imageFolder>-</imageFolder> 
+					<imageFolderFocus>-</imageFolderFocus>          
+					<imageFolder>-</imageFolder> 
+					<font>font14</font>
+					<downloadColor>ffFFFFFFFF</downloadColor>
+					<remoteColor>ffFFFFFFFF</remoteColor>		
+					<textureWidthBig>300</textureWidthBig>
+					<textureHeightBig>55</textureHeightBig>
+					<itemWidthBig>300</itemWidthBig>
+					<itemHeightBig>55</itemHeightBig>                                        
+					<thumbWidthBig>300</thumbWidthBig>
+					<thumbHeightBig>55</thumbHeightBig>
+					<thumbPosXBig>0</thumbPosXBig>
+					<thumbPosYBig>0</thumbPosYBig>
+					<thumbZoom>yes</thumbZoom>
+					<enableFocusZoom>no</enableFocusZoom>
+					<keepaspectratio>no</keepaspectratio> 
+					<showFrame>true</showFrame>
+					<frameNoFocus>-</frameNoFocus> 
+					<frameFocus>episode.thumb.frame.png</frameFocus>
+					<onleft>2</onleft>
+					<onright>2</onright>      
+					<unfocusedAlpha>250</unfocusedAlpha>            
+					<scrollOffset>1</scrollOffset>
+					<zoomXPixels>18</zoomXPixels>
+					<zoomYPixels>26</zoomYPixels>  
+				</control>
+				<control>
+					<description>Filmstrip view</description>		 
+					<type>filmstrip</type>
+					<id>50</id>
+					<onup>2</onup>
+					<ondown>2</ondown>
+					<dimColor>90ffffff</dimColor>		
+					<posX>40</posX>
+					<posY>180</posY>
+					<spinPosX>1400</spinPosX>
+					<spinPosY>680</spinPosY>
+					<scrollOffset>3</scrollOffset>
+					<width>1280</width>					
+					<height>576</height>
+					<thumbWidth>131</thumbWidth>
+					<thumbHeight>192</thumbHeight>
+					<thumbPosX>10</thumbPosX>
+					<thumbPosY>9</thumbPosY>        
+					<itemWidth>175</itemWidth>
+					<itemHeight>285</itemHeight>
+					<textureWidth>149</textureWidth>
+					<textureHeight>265</textureHeight>		  
+					<imageFolderFocus>-</imageFolderFocus> 
+					<frame>poster_frame_rounder_corners_flip.png</frame>
+					<frameFocus>poster_frame_rounder_corners_flip_focus.png</frameFocus>
+					<thumbs flipY="true" diffuse="diffuseoverlay.png"/>
+					<InfoImage>-</InfoImage>
+					<background>-</background>
+					<showFrame>yes</showFrame>
+					<showFolder>no</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>		  		  
+					<unfocusedAlpha>255</unfocusedAlpha>	  
+					<thumbAnimation effect="zoom" tween="back" acceleration="-4" easing="out"  start="100,100" reversible="false" end="130,130" center="0,325" time="450">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="130,130"  reversible="false" end="100,100" center="0,290" time="200">unfocus</thumbAnimation>		  
+					<animation effect="slide" start="1350,0" time="1200" acceleration="-0.9" reversible="false">focus</animation>
+					<animation effect="slide" end="-1350,0" time="1400" acceleration="0.5" reversible="false">unfocus</animation>	  
+				</control>		
+				<control>
+					<description>Textlist (series and/or seasons if set and Episodes)</description>
+					<type>listcontrol</type>
+					<id>50</id>		         
+					<posY>120</posY>
+					<posX>866</posX>
+					<height>375</height>
+					<width>285</width>
+					<spinPosY>800</spinPosY>
+					<spinPosX>1400</spinPosX>
+					<textXOff>16</textXOff>
+					<textYOff>0</textYOff>
+					<textureFocus>playlist_sub_focus.png</textureFocus> 
+					<textureNoFocus>playlist_sub_nofocus.png</textureNoFocus> 
+					<textureUp>-</textureUp>
+					<textureDown>-</textureDown>
+					<spinCanFocus>no</spinCanFocus>
+					<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->
+					<textureHeight>35</textureHeight> 					
+					<onleft>2</onleft>
+					<onright>2</onright>
+					<unfocusedAlpha>250</unfocusedAlpha>
+					<dimColor>ffffffff</dimColor>
+					<textcolor>ffffffff</textcolor>
+					<selectedColor>ffE5F5FF</selectedColor>	
+					<shadedColor>ffffffff</shadedColor>
+					<playedColor>ffffffff</playedColor>
+					<textcolor2>ffffffff</textcolor2>
+					<textcolor3>ffffffff</textcolor3>
+					<colordiffuse>ffffffff</colordiffuse>		
+					<spaceBetweenItems>-1</spaceBetweenItems>
+					<textXOff>-95</textXOff>
+					<textYOff>0</textYOff>		  
+					<textXOff2>255</textXOff2>
+					<textXOff3>320</textXOff3>		  
+					<textYOff3>6</textYOff3>
+					<IconYOff>4</IconYOff>
+					<IconXOff>287</IconXOff>
+					<font>font14</font>
+					<font2>font14</font2>
+					<font3>font11</font3>		  
+					<itemHeight>24</itemHeight>
+					<itemWidth>96</itemWidth>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

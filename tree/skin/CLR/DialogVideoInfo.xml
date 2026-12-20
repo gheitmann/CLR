@@ -1,0 +1,398 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>2003</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label:3</define>
+	<controls>
+
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1280</width>
+			<height>720</height>
+		</control>
+
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.solid.png</texture>
+		</control>
+		
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<posX>29</posX>
+			<posY>68</posY>
+			<width>256</width>
+			<height>720</height>
+			<layout>GridLayout(6,0,0,0)</layout>
+
+			<control>
+				<description>Play Button</description>
+				<type>button</type>
+				<id>2</id>
+				<label>208</label>
+				<onup>17</onup>
+				<ondown>10</ondown>
+				<onleft>6</onleft>
+				<onright>3</onright>
+				<font>font16BC</font>
+				<textureFocus>-</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolor>ffffffff</textcolor>
+				<colordiffuse>ffffffff</colordiffuse>
+				<textcolorNoFocus>90cccccc</textcolorNoFocus>							
+			</control>
+			<control>
+				<description>Plot</description>
+				<type>togglebutton</type>
+				<id>3</id>
+				<label>207</label>
+				<onup>17</onup>
+				<ondown>10</ondown>
+				<onleft>2</onleft>
+				<onright>4</onright>
+				<font>font16BC</font>
+				<textureFocus>-</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolor>ffffffff</textcolor>
+				<colordiffuse>ffffffff</colordiffuse>
+				<textcolorNoFocus>90cccccc</textcolorNoFocus>	
+				<textYOff>5</textYOff>			
+				<textureFocus>togglebutton_on.png</textureFocus>
+				<textureNoFocus>togglebutton_on.png</textureNoFocus>
+				<AltTextureFocus>togglebutton_off.png</AltTextureFocus>
+				<AltTextureNoFocus>togglebutton_off.png</AltTextureNoFocus>				
+			</control>
+			<control>
+				<description>Cast</description>
+				<type>togglebutton</type>
+				<id>4</id>
+				<label>206</label>
+				<onup>17</onup>
+				<ondown>10</ondown>
+				<onleft>3</onleft>
+				<onright>5</onright>
+				<font>font16BC</font>
+				<textureFocus>-</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolor>ffffffff</textcolor>
+				<colordiffuse>ffffffff</colordiffuse>
+				<textcolorNoFocus>90cccccc</textcolorNoFocus>	
+				<textYOff>5</textYOff>						
+				<textureFocus>togglebutton_on.png</textureFocus>
+				<textureNoFocus>togglebutton_on.png</textureNoFocus>
+				<AltTextureFocus>togglebutton_off.png</AltTextureFocus>
+				<AltTextureNoFocus>togglebutton_off.png</AltTextureNoFocus>				
+			</control>
+			<control>
+				<description>Refresh</description>
+				<type>button</type>
+				<id>5</id>
+				<label>184</label>
+				<onup>17</onup>
+				<ondown>10</ondown>
+				<onleft>4</onleft>
+				<onright>6</onright>
+				<font>font16BC</font>
+				<textureFocus>-</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolor>ffffffff</textcolor>
+				<colordiffuse>ffffffff</colordiffuse>
+				<textcolorNoFocus>90cccccc</textcolorNoFocus>							
+			</control>
+			<control>
+				<description>Watched</description>
+				<type>togglebutton</type>
+				<id>6</id>
+				<label>1010</label>
+				<onup>17</onup>
+				<ondown>10</ondown>
+				<onleft>5</onleft>
+				<onright>2</onright>
+				<font>font16BC</font>
+				<textureFocus>-</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolor>ffffffff</textcolor>
+				<colordiffuse>ffffffff</colordiffuse>			
+				<textcolorNoFocus>90cccccc</textcolorNoFocus>
+				<textYOff>5</textYOff>						
+				<textureFocus>togglebutton_on.png</textureFocus>
+				<textureNoFocus>togglebutton_on.png</textureNoFocus>
+				<AltTextureFocus>togglebutton_off.png</AltTextureFocus>
+				<AltTextureNoFocus>togglebutton_off.png</AltTextureNoFocus>					
+			</control>
+		</control>
+
+		<!--            :: MAIN DETAILS ::            -->
+
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>21</id>
+			<posX>27</posX>
+			<posY>123</posY>
+			<width>219</width>
+			<height>336</height>
+			<keepaspectratio>no</keepaspectratio>	
+			<texture>#thumb</texture>
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>10</posX>
+			<posY>108</posY>
+			<width>251</width>
+			<height>374</height>
+			<texture>poster_frame_rounder_corners.png</texture>	  
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Movie Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>308</posX>
+			<posY>125</posY>
+			<width>900</width>
+			<font>font22</font>
+			<label>#title</label>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+
+		<control>
+			<description>Year below the movie title</description>
+			<type>label</type>
+			<label>#year</label>
+			<id>0</id>
+			<posX>308</posX>
+			<posY>170</posY>
+			<width>900</width>
+			<font>font14</font>
+			<textcolor>ff909090</textcolor>
+		</control>
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>20</id>
+			<posX>308</posX>
+			<posY>200</posY>
+			<width>515</width>
+			<height>270</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<font>font14</font>
+			<label>#plot</label>
+			<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Cast</description>
+			<type>textbox</type>
+			<id>22</id>
+			<posX>308</posX>
+			<posY>200</posY>
+			<width>515</width>
+			<height>270</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<font>font14</font>
+			<label>#cast</label>
+		</control>
+
+		<!--            :: SIDE DETAILS ::            -->
+
+		<control>
+			<description>image:</description>
+			<type>label</type>
+			<id>30</id>
+			<posX>875</posX>
+			<posY>170</posY>
+			<label>734</label>
+			<font>font14</font>
+			<textcolor>ffcccccc</textcolor>
+		</control>
+		<control>
+			<description>spin control</description>
+			<type>spincontrol</type>
+			<id>10</id>
+			<posX>1110</posX>
+			<posY>173</posY>
+			<onup>6</onup>
+			<ondown>11</ondown>
+			<onleft>10</onleft>
+			<onright>10</onright>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+
+		<control>
+			<description>disc:</description>
+			<type>label</type>
+			<id>100</id>
+			<posX>875</posX>
+			<posY>190</posY>
+			<label>427</label>
+			<font>font14</font>
+			<textcolor>ffcccccc</textcolor>
+		</control>
+		<control>
+			<description>disc select</description>
+			<type>spincontrol</type>
+			<id>11</id>
+			<posX>1110</posX>
+			<posY>193</posY>
+			<onup>10</onup>
+			<onleft>11</onleft>
+			<onright>11</onright>
+			<buddycontrolid>100</buddycontrolid>
+			<showrange>no</showrange>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+
+		<control>
+			<type>label</type>
+			<posX>875</posX>
+			<posY>210</posY>
+			<width>700</width>
+			<font>font14</font>
+			<textcolor>ffcccccc</textcolor>
+			<label>STAR RATING:</label>
+		</control>
+
+		<control>
+			<type>label</type>
+			<posX>1076</posX>
+			<posY>210</posY>
+			<width>700</width>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+			<label>#rating / 10</label>
+		</control>
+
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>1085</posX>
+			<posY>240</posY>
+			<textureWidth>25</textureWidth>
+			<textureHeight>25</textureHeight>
+			<subitems>
+				<subitem>-.png</subitem>
+				<subitem>starwhite.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>5</imagesToDraw>
+			<percentage>#rating</percentage>
+		</control>
+
+		<control>
+			<description>Director Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>875</posX>
+			<posY>260</posY>
+			<width>360</width>
+			<font>font14</font>
+			<label>Director</label>
+			<textcolor>ffcccccc</textcolor>
+		</control>
+
+		<control>
+			<type>textbox</type>
+			<label>#director</label>
+			<posX>875</posX>
+			<posY>280</posY>
+			<width>360</width>
+			<font>font14</font>
+		</control>
+
+		<control>
+			<description>Movie Details Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>875</posX>
+			<posY>320</posY>
+			<width>360</width>
+			<font>font14</font>
+			<label>MOVIE DETAILS</label>
+			<textcolor>ffcccccc</textcolor>
+		</control>
+
+		<control>
+			<type>textboxscrollup</type>
+			<posX>875</posX>
+			<posY>345</posY>
+			<width>360</width>
+			<height>127</height>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+			<label>#genre
+#year
+#runtime minutes
+#mpaarating</label>
+			<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+		</control>
+
+		<import>common.time.xml</import>
+		<import>common.overlays.xml</import>	
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>4</posX>
+			<posY>7</posY>
+			<width>37</width>
+			<height>28</height>
+			<texture>MPLogo.png</texture>	  
+		</control>		
+
+		<control>
+			<description>Window Header shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>46</posX>
+			<posY>2</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>FF333333</textcolor>
+			<label>#SkinTranslation.Translations.VideoInfo.Label</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Window Header</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>1</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>ffcccccc</textcolor>
+			<label>#SkinTranslation.Translations.VideoInfo.Label</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+	</controls>
+	
+</window>

@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>35</id>
+<defaultcontrol>61700</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+<define>#usePlayFanart:Yes</define>
+<define>#useRandomGamesFanart:No</define>
+<define>#useRandomTVSeriesFanart:Yes</define>
+<define>#useRandomPluginsFanart:No</define>
+<define>#useRandomMovingPicturesFanart:Yes</define>
+<define>#useRandomMusicFanart:Yes</define>
+<define>#useRandomPicturesFanart:Yes</define>
+<define>#useRandomTVFanart:Yes</define>
+<define>#useRandomMoviesFanart:No</define>
+
+<controls>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>98761234</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919291</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919292</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+  <type>label</type>
+  <id>91919293</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 1 RANDOM VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919297</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 2 RANDOM VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919298</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 1 PLAY VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919295</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 2 PLAY VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919296</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+  <type>label</type>
+  <id>91919294</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>BACKGROUND 0</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\tvguide\tvguide3_default.jpg</texture>
+  <visible>[Control.HasFocus(61707)|Control.HasFocus(61807)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 1_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.picture.backdrop1.any</texture>
+  <visible>[Control.HasFocus(61700)|Control.HasFocus(61800)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 1_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.picture.backdrop2.any</texture>
+  <visible>[Control.HasFocus(61700)|Control.HasFocus(61800)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\shutdownbg\default.jpg</texture>
+  <visible>[Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 3_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop1.any</texture>
+  <visible>[Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)]+control.isvisible(91919297)+![control.isvisible(91919294)|Control.isvisible(98761234)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 3_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop2.any</texture>
+  <visible>[Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)]+control.isvisible(91919298)+![control.isvisible(91919294)|Control.isvisible(98761234)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>FANART BACKGROUND 3_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop1.play</texture>
+  <visible>[Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.isvisible(98761234)]+player.hasmedia+control.isvisible(91919295)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>FANART BACKGROUND 3_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop2.play</texture>
+  <visible>[Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.isvisible(98761234)]+player.hasmedia+control.isvisible(91919296)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 4_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tvseries.backdrop1.any</texture>
+  <visible>[Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 4_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tvseries.backdrop2.any</texture>
+  <visible>[Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 5_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.movingpicture.backdrop1.any</texture>
+  <visible>[Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 5_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.movingpicture.backdrop2.any</texture>
+  <visible>[Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 6</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\settings\default.jpg</texture>
+  <visible>[Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 7_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tv.backdrop1.any</texture>
+  <visible>[Control.HasFocus(61706)|Control.HasFocus(61806)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 7_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tv.backdrop2.any</texture>
+  <visible>[Control.HasFocus(61706)|Control.HasFocus(61806)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND 8</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations//weatherbg//#infoservice.weather.today.img.small.filenamewithoutext//weather.jpg</texture>
+  <visible>[Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(73071091)]</visible>
+  <animation effect="fade" time="850">VisibleChange</animation>
+</control>
+ 
+
+<control>
+  <description>BACKGROUND 0</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>overlay.default.png</texture>  
+</control>
+
+<control>
+  <description>RSS Overlay</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>506</posX>
+  <posY>692</posY>
+  <width>775</width>
+  <height>29</height>
+  <texture>overlay.rss.png</texture>
+  <animation effect="slide" start="750,0" end="0,0" tween="quadratic" easing="in" time="350" delay="100">WindowOpen</animation>
+</control>
+
+<control>
+  <description>RSS Items</description>
+  <type>fadelabel</type>
+  <id>0</id>
+  <width>790</width>
+  <height>50</height>
+  <posY>694</posY>
+  <posX>540</posX>	
+  <font>font14</font>
+  <textcolor>FFFFFFFF</textcolor>
+  <label>#infoservice.feed.titles</label>
+  <wrapString> :: </wrapString>
+  <animation effect="fade" time="250" delay="450">WindowOpen</animation>
+</control>
+
+<import>basichome.menu.xml</import> 
+
+<!--WEATHER*****************************************-->
+<control>
+  <description>Weather Label</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1107</posX>
+  <posY>500</posY>
+  <width>163</width>
+  <align>center</align>
+  <label>6030</label>
+  <font>font14</font>
+  <textcolor>ffffffff</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Weather Icon</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>1150</posX>
+  <posY>505</posY>
+  <width>80</width>
+  <height>80</height>
+  <texture>WeatherBg/128/#infoservice.weather.today.img.big.filenamewithext</texture>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Weather Temperature</description>
+  <type>label</type>
+  <id>32</id>
+  <posX>1097</posX>
+  <posY>600</posY>
+  <width>185</width>
+  <align>center</align>
+  <label>#infoservice.weather.today.temp</label>
+  <textcolor>ffffffff</textcolor>
+  <font>font16</font>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Feels Like Label</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1107</posX>
+  <posY>615</posY>
+  <label>402</label>
+  <font>font11</font>
+  <textcolor>ffcccccc</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Feels Like Label Value</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1270</posX>
+  <posY>615</posY>
+  <label>#infoservice.weather.today.feelsliketemp</label>
+  <font>font11</font>
+  <align>right</align>
+  <textcolor>ffffffff</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Humidity Label</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1107</posX>
+  <posY>638</posY>
+  <label>406</label>
+  <font>font11</font>
+  <textcolor>ffcccccc</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>Humidity Value</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1270</posX>
+  <posY>638</posY>
+  <label>#infoservice.weather.today.humidity</label>
+  <font>font11</font>
+  <align>right</align>
+  <textcolor>ffffffff</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <description>UV Index Label</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1107</posX>
+  <posY>661</posY>
+  <label>403</label>
+  <font>font11</font>
+  <textcolor>ffcccccc</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>		
+
+<control>
+  <description>UV Index Value</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>1270</posX>
+  <posY>661</posY>
+  <label>#infoservice.weather.today.uvindex</label>
+  <font>font11</font>
+  <align>right</align>
+  <textcolor>ffffffff</textcolor>
+  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+</control>
+
+<control>
+  <id>0</id>
+  <type>image</type>
+  <posX>4</posX>
+  <posY>7</posY>
+  <width>37</width>
+  <height>28</height>
+  <texture>MPLogo.png</texture>	  
+</control>
+
+<control>
+  <description>Window Header</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>45</posX>
+  <posY>1</posY>	  
+  <width>400</width>
+  <height>50</height>
+  <align>left</align>
+  <font>font22</font>
+  <textcolor>ffcccccc</textcolor>
+  <label>Home</label>
+  <shadowAngle>45</shadowAngle>
+  <shadowDistance>1</shadowDistance>
+  <shadowColor>FF333333</shadowColor>
+</control>		
+<import>common.basichome.latest.xml</import> 
+<import>common.overlays.xml</import>	
+<import>common.time.xml</import>	
+<import>common.overlay.fanart.xml</import>
+<import>CLR.version.xml</import>    
+ 
+</controls>
+</window>

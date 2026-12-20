@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>   
+
+		<control>
+			<description>Date and Time shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1276</posX>
+			<posY>5</posY>
+			<width>600</width>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<label>#date | #time</label>
+			<align>right</align>
+		</control> 
+
+		<control>
+			<description>Date and Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1275</posX>
+			<posY>4</posY>
+			<width>600</width>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<label>#date | #time</label>
+			<align>right</align>
+		</control>
+
+		<control>
+			<description>Weather Condition shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1276</posX>
+			<posY>31</posY>
+			<width>600</width>
+			<textcolor>FF333333</textcolor>
+			<font>font13</font>
+			<label>#infoservice.weather.today.temp - #infoservice.weather.today.condition</label>
+			<align>right</align>
+		</control>
+
+		<control>
+			<description>Weather Condition</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1275</posX>
+			<posY>30</posY>
+			<width>600</width>
+			<textcolor>ffffffff</textcolor>
+			<font>font13</font>
+			<label>#infoservice.weather.today.temp - #infoservice.weather.today.condition</label>
+			<align>right</align>
+		</control>	
+
+	</controls>
+</window>

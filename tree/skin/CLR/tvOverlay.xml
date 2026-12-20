@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+	<id>3002</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<controls>
+		<control>
+			<description>rec logo</description>
+			<type>image</type>
+			<id>4</id>
+			<posX>2</posX>
+			<posY>35</posY>
+			<width>60</width>
+			<height>25</height>
+			<texture>rec_indicator.png</texture>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+	</controls>
+</window>

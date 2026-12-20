@@ -1,0 +1,4531 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+    <!--MENU **********************************************-->
+
+    <control>
+        <description>Dummy Basichome Button</description>
+        <type>button</type>
+        <id>12398756</id>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>-</label>
+        <font>font12</font>
+        <visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]|Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)</visible>
+    </control>
+
+    <control>
+        <description>Next Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>1254</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>next.arrow.png</texture>
+        <visible>Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control>
+        <description>Previous Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>previous.arrow.png</texture>
+        <visible>Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 0</description>
+        <type>button</type>
+        <id>61700</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Photos</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>2</hyperlink>
+        <hover>-</hover>
+<onleft>61814</onleft>
+<onright>61701</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Photos</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>View Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61700)|control.hasfocus(61800)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Photos</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Pictures</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61700)|control.hasfocus(61800)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 0</description>
+        <type>button</type>
+        <id>61800</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Photos</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>2</hyperlink>
+        <hover>-</hover>
+<onleft>61814</onleft>
+<onright>61701</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Photos2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61703)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61701)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61702)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Photos13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Photos</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 1</description>
+        <type>button</type>
+        <id>61701</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Music</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>501</hyperlink>
+        <hover>-</hover>
+<onleft>61800</onleft>
+<onright>61702</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Music</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Listen To</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61701)|control.hasfocus(61801)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Music</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Music</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61701)|control.hasfocus(61801)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 1</description>
+        <type>button</type>
+        <id>61801</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Music</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>501</hyperlink>
+        <hover>-</hover>
+<onleft>61800</onleft>
+<onright>61702</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Music2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61704)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>[[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]|Control.IsVisible(61100)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61701)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61701)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61702)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61703)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 2</description>
+        <type>button</type>
+        <id>61702</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Music Playlist</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>500</hyperlink>
+        <hover>-</hover>
+<onleft>61801</onleft>
+<onright>61703</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Music Playlist</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Listen To</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61702)|control.hasfocus(61802)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Music Playlist</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Music</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61702)|control.hasfocus(61802)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 2</description>
+        <type>button</type>
+        <id>61802</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Music Playlist</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>500</hyperlink>
+        <hover>-</hover>
+<onleft>61801</onleft>
+<onright>61703</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Music Playlist2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61705)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>[[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]|Control.IsVisible(61100)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>[Control.HasFocus(61701)|Control.IsVisible(61101)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61702)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61702)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61703)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61704)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Music Playlist13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Music Playlist</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 3</description>
+        <type>button</type>
+        <id>61703</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Movies</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>96742</hyperlink>
+        <hover>-</hover>
+<onleft>61802</onleft>
+<onright>61704</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Movies</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Watch Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61703)|control.hasfocus(61803)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Movies</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Movies</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61703)|control.hasfocus(61803)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 3</description>
+        <type>button</type>
+        <id>61803</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Movies</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>96742</hyperlink>
+        <hover>-</hover>
+<onleft>61802</onleft>
+<onright>61704</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Movies2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61706)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>[Control.HasFocus(61701)|Control.IsVisible(61101)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>[Control.HasFocus(61702)|Control.IsVisible(61102)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61703)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61703)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61704)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61705)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Movies13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Movies</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 4</description>
+        <type>button</type>
+        <id>61704</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>DVD</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>3001</hyperlink>
+        <hover>-</hover>
+<onleft>61803</onleft>
+<onright>61705</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For DVD</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Watch A</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61704)|control.hasfocus(61804)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For DVD</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>DVD</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61704)|control.hasfocus(61804)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 4</description>
+        <type>button</type>
+        <id>61804</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>DVD</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>3001</hyperlink>
+        <hover>-</hover>
+<onleft>61803</onleft>
+<onright>61705</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>DVD2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61707)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>[Control.HasFocus(61702)|Control.IsVisible(61102)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>[Control.HasFocus(61703)|Control.IsVisible(61103)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61704)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61704)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61705)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61706)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>DVD13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>DVD</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 5</description>
+        <type>button</type>
+        <id>61705</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>OnlineVideos</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>4755</hyperlink>
+        <hover>-</hover>
+<onleft>61804</onleft>
+<onright>61706</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For OnlineVideos</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>View Streamed</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61705)|control.hasfocus(61805)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For OnlineVideos</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Videos</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61705)|control.hasfocus(61805)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 5</description>
+        <type>button</type>
+        <id>61805</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>OnlineVideos</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>4755</hyperlink>
+        <hover>-</hover>
+<onleft>61804</onleft>
+<onright>61706</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>OnlineVideos2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61708)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>[Control.HasFocus(61703)|Control.IsVisible(61103)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>[Control.HasFocus(61704)|Control.IsVisible(61104)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61705)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61705)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61706)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61707)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61802)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>OnlineVideos13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>OnlineVideos</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 6</description>
+        <type>button</type>
+        <id>61706</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>1</hyperlink>
+        <hover>-</hover>
+<onleft>61805</onleft>
+<onright>61707</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For TV</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>View Live</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61706)|control.hasfocus(61806)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For TV</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>TV</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61706)|control.hasfocus(61806)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 6</description>
+        <type>button</type>
+        <id>61806</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>1</hyperlink>
+        <hover>-</hover>
+<onleft>61805</onleft>
+<onright>61707</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>TV2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61709)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>[Control.HasFocus(61704)|Control.IsVisible(61104)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>[Control.HasFocus(61705)|Control.IsVisible(61105)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61706)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61706)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61707)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61708)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61803)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 7</description>
+        <type>button</type>
+        <id>61707</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Guide</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>600</hyperlink>
+        <hover>-</hover>
+<onleft>61806</onleft>
+<onright>61708</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For TV Guide</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Watch The</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61707)|control.hasfocus(61807)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For TV Guide</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>TV Guide</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61707)|control.hasfocus(61807)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 7</description>
+        <type>button</type>
+        <id>61807</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Guide</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>600</hyperlink>
+        <hover>-</hover>
+<onleft>61806</onleft>
+<onright>61708</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>TV Guide2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61710)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>[Control.HasFocus(61705)|Control.IsVisible(61105)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>[Control.HasFocus(61706)|Control.IsVisible(61106)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61707)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61707)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61708)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61709)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61804)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Guide13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Guide</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 8</description>
+        <type>button</type>
+        <id>61708</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Recordings</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>603</hyperlink>
+        <hover>-</hover>
+<onleft>61807</onleft>
+<onright>61709</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For TV Recordings</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Watch Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61708)|control.hasfocus(61808)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For TV Recordings</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Recorded TV</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61708)|control.hasfocus(61808)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 8</description>
+        <type>button</type>
+        <id>61808</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Recordings</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>603</hyperlink>
+        <hover>-</hover>
+<onleft>61807</onleft>
+<onright>61709</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>TV Recordings2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61711)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>[Control.HasFocus(61706)|Control.IsVisible(61106)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>[Control.HasFocus(61707)|Control.IsVisible(61107)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61708)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61708)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61709)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61710)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61805)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Recordings13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Recordings</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 9</description>
+        <type>button</type>
+        <id>61709</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Series</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>9811</hyperlink>
+        <hover>-</hover>
+<onleft>61808</onleft>
+<onright>61710</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For TV Series</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Watch Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61709)|control.hasfocus(61809)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For TV Series</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Series</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61709)|control.hasfocus(61809)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 9</description>
+        <type>button</type>
+        <id>61809</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>TV Series</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>9811</hyperlink>
+        <hover>-</hover>
+<onleft>61808</onleft>
+<onright>61710</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>TV Series2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61712)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>[Control.HasFocus(61707)|Control.IsVisible(61107)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>[Control.HasFocus(61708)|Control.IsVisible(61108)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61709)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61709)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61710)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61711)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61806)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>TV Series13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>TV Series</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 10</description>
+        <type>button</type>
+        <id>61710</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Weather Forecast</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>2600</hyperlink>
+        <hover>-</hover>
+<onleft>61809</onleft>
+<onright>61711</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Weather Forecast</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>View The</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61710)|control.hasfocus(61810)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Weather Forecast</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Weather Forecast</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61710)|control.hasfocus(61810)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 10</description>
+        <type>button</type>
+        <id>61810</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Weather Forecast</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>2600</hyperlink>
+        <hover>-</hover>
+<onleft>61809</onleft>
+<onright>61711</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Weather Forecast2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>[Control.HasFocus(61708)|Control.IsVisible(61108)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>[Control.HasFocus(61709)|Control.IsVisible(61109)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61710)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61710)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61711)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61712)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61807)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Weather Forecast13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Weather Forecast</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 11</description>
+        <type>button</type>
+        <id>61711</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Settings</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>4</hyperlink>
+        <hover>-</hover>
+<onleft>61810</onleft>
+<onright>61712</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Settings</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Manage</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61711)|control.hasfocus(61811)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Settings</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Settings</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61711)|control.hasfocus(61811)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 11</description>
+        <type>button</type>
+        <id>61811</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Settings</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>4</hyperlink>
+        <hover>-</hover>
+<onleft>61810</onleft>
+<onright>61712</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Settings2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>[Control.HasFocus(61709)|Control.IsVisible(61109)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>[Control.HasFocus(61710)|Control.IsVisible(61110)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61711)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61711)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61712)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61808)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Settings13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Settings</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 12</description>
+        <type>button</type>
+        <id>61712</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Plugins</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>34</hyperlink>
+        <hover>-</hover>
+<onleft>61811</onleft>
+<onright>61713</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Plugins</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Goto</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61712)|control.hasfocus(61812)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Plugins</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Plugins</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61712)|control.hasfocus(61812)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 12</description>
+        <type>button</type>
+        <id>61812</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Plugins</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>34</hyperlink>
+        <hover>-</hover>
+<onleft>61811</onleft>
+<onright>61713</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Plugins2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>[Control.HasFocus(61710)|Control.IsVisible(61110)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>[Control.HasFocus(61711)|Control.IsVisible(61111)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61712)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61712)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61809)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Plugins13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Plugins</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 13</description>
+        <type>button</type>
+        <id>61713</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Shutdown</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <action>99</action>
+        <hover>-</hover>
+<onleft>61812</onleft>
+<onright>61714</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Shutdown</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Shutdown Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61713)|control.hasfocus(61813)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Shutdown</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Media Center</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61713)|control.hasfocus(61813)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 13</description>
+        <type>button</type>
+        <id>61813</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Shutdown</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <action>99</action>
+        <hover>-</hover>
+<onleft>61812</onleft>
+<onright>61714</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Shutdown2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61701)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>[Control.HasFocus(61711)|Control.IsVisible(61111)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>[Control.HasFocus(61712)|Control.IsVisible(61112)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61713)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61810)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Shutdown13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Shutdown</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+    <control clrtype="Menu">
+        <description>Menu Button 14</description>
+        <type>button</type>
+        <id>61714</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Exit</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <action>97</action>
+        <hover>-</hover>
+<onleft>61813</onleft>
+<onright>61700</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+    <control>
+        <description>Menu Caption 1 For Exit</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>150</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font22</font>
+        <textcolor>ffcccccc</textcolor>
+        <label>Exit Your</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61714)|control.hasfocus(61814)]+window.istopmost(35)</visible>
+    </control>
+
+    <control>
+        <description>Menu Caption 2 For Exit</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>14</posX>
+        <posY>185</posY>	  
+        <width>400</width>
+        <height>50</height>
+        <align>left</align>
+        <font>font50BC</font>
+        <textcolor>ff99A4B2</textcolor>
+        <label>Media Center</label>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>1</shadowDistance>
+        <shadowColor>FF333333</shadowColor>
+        <visible>[control.hasfocus(61714)|control.hasfocus(61814)]+window.istopmost(35)</visible>
+    </control>		
+    <control clrtype="Menu">
+        <description>Menu Button 14</description>
+        <type>button</type>
+        <id>61814</id>
+        <posX>0</posX>
+        <posY>68</posY>
+        <width>244</width>
+        <height>72</height>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Exit</label>
+        <textcolor>00ffffff</textcolor>
+        <colordiffuse>00ffffff</colordiffuse>
+        <disabledcolor>00ffffff</disabledcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <font>font16BC</font>
+        <action>97</action>
+        <hover>-</hover>
+<onleft>61813</onleft>
+<onright>61700</onright>
+        <onup>991799</onup>
+        <ondown>12398755</ondown>
+    </control>
+
+<control>
+<description>Exit2</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61702)</visible>
+<animation effect="slide" end="-274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="-274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit3</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>[Control.HasFocus(61712)|Control.IsVisible(61112)]</visible>
+<animation effect="slide" start="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit4</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>[Control.HasFocus(61713)|Control.IsVisible(61113)]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit5</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit5</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61714)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit6</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>[Control.HasFocus(61700)]|[![Control.HasFocus(61800)|Control.HasFocus(61701)|Control.HasFocus(61801)|Control.HasFocus(61702)|Control.HasFocus(61802)|Control.HasFocus(61703)|Control.HasFocus(61803)|Control.HasFocus(61704)|Control.HasFocus(61804)|Control.HasFocus(61705)|Control.HasFocus(61805)|Control.HasFocus(61706)|Control.HasFocus(61806)|Control.HasFocus(61707)|Control.HasFocus(61807)|Control.HasFocus(61708)|Control.HasFocus(61808)|Control.HasFocus(61709)|Control.HasFocus(61809)|Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(61711)|Control.HasFocus(61811)|Control.HasFocus(61712)|Control.HasFocus(61812)|Control.HasFocus(61713)|Control.HasFocus(61813)|Control.HasFocus(61714)|Control.HasFocus(61814)]+[window.istopmost(0)|window.istopmost(34)|window.istopmost(1)]]</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit7</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61701)</visible>
+<animation effect="slide" start="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit8</description>
+<type>label</type>
+<posX>1006</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61811)</visible>
+<animation effect="slide" end="274,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" end="274,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit9</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61812)</visible>
+<animation effect="slide" start="0,0" end="244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="0,0" end="244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit10</description>
+<type>label</type>
+<posX>762</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61813)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit11</description>
+<type>label</type>
+<posX>519</posX>
+<posY>56</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ff333333</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit11</description>
+<type>label</type>
+<posX>518</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>ffffffff</textcolor>
+<colordiffuse>ffffffff</colordiffuse>
+<disabledcolor>ffffffff</disabledcolor>
+<textcolorNoFocus>90cccccc</textcolorNoFocus>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61814)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit12</description>
+<type>label</type>
+<posX>274</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61800)</visible>
+<animation effect="slide" start="-244,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" time="0" reversible="false">windowopen</animation>
+</control>
+<control>
+<description>Exit13</description>
+<type>label</type>
+<posX>30</posX>
+<posY>55</posY>
+<width>244</width>
+<height>72</height>
+<textcolor>90cccccc</textcolor>
+<font>font16BC</font>
+<align>center</align>
+<label>Exit</label>
+<visible>Control.HasFocus(61801)</visible>
+<animation effect="slide" start="-244,0" end="30,0" time="1000" acceleration="-0.9" reversible="false">visiblechange</animation>
+<animation effect="slide" start="-244,0" end="30,0" time="0" reversible="false">windowopen</animation>
+</control>
+</controls>
+</window>

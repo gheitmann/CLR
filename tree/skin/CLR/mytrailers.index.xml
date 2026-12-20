@@ -1,0 +1,541 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<controls>    
+
+		<control>
+			<description>Spin Control Label</description>
+			<type>label</type>
+			<label>#itemcount</label>
+			<id>0</id>
+			<posX>720</posX>
+			<posY>2</posY>
+			<font>font12</font>
+			<align>right</align>	  
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>   
+
+		<!-- NO MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>defaultposter.png</texture>
+			<visible>Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>145</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>#selectedthumb</texture>
+			<visible>Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>482</posY>
+			<width>170</width>
+			<height>242</height>
+			<texture>poster_frame_rounder_corners.png</texture>	  
+			<visible>Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Title shadow </description>
+			<type>label</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>486</posY>
+			<width>660</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#selecteditem</label>
+			<visible>Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>485</posY>
+			<width>660</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#selecteditem</label>
+			<visible>Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<!-- MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Title shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>376</posX>
+			<posY>486</posY>
+			<width>470</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#selecteditem</label>
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>485</posY>
+			<width>470</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#selecteditem</label>
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+	
+		
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<id>0</id>
+			<posX>27</posX>
+			<posY>123</posY>
+			<width>219</width>
+			<height>336</height>
+			<texture>defaultposter.png</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!control.hasthumb(61115)</visible>
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>61115</id>
+			<posX>27</posX>
+			<posY>123</posY>
+			<width>219</width>
+			<height>336</height>
+			<texture>#selectedthumb</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>10</posX>
+			<posY>108</posY>
+			<width>251</width>
+			<height>366</height>
+			<texture>poster_frame_rounder_corners.png</texture>	  
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+		</control>		
+
+
+
+    <!--MENU **********************************************-->
+
+    <import>basichome.menu.xml</import>
+
+    <control>
+        <description>Dummy Basichome Button</description>
+        <type>button</type>
+        <id>12398755</id>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>-</label>
+        <font>font12</font>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>2</onup>
+        <ondown>2</ondown>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 0</description>
+        <type>button</type>
+        <id>2</id>
+        <posX>30</posX>
+        <posY>68</posY>
+        <width>230</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>100</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hover>-</hover>
+        <onleft>78</onleft>
+        <onright>3</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 1</description>
+        <type>sortbutton</type>
+        <id>3</id>
+        <posX>290</posX>
+        <posY>68</posY>
+        <width>260</width>
+        <label>103</label>
+        <onleft>2</onleft>
+        <onright>6</onright>
+        <onup>2</onup>
+        <ondown>6</ondown>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <textYOff>5</textYOff>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+    <control clrtype="Menu">
+        <description>Menu Button 2</description>
+        <type>button</type>
+        <id>6</id>
+        <posX>580</posX>
+        <posY>68</posY>
+        <width>342</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>#MyTrailers.Provider</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hover>-</hover>
+        <onleft>3</onleft>
+        <onright>5</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 3</description>
+        <type>button</type>
+        <id>5</id>
+        <posX>952</posX>
+        <posY>68</posY>
+        <width>134</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>184</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hover>-</hover>
+        <onleft>6</onleft>
+        <onright>76</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control>
+        <description>Next Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>1254</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>next.arrow.png</texture>
+        <visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control>
+        <description>Previous Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>previous.arrow.png</texture>
+        <visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(6)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 4</description>
+        <type>button</type>
+        <id>76</id>
+        <posX>30</posX>
+        <posY>68</posY>
+        <width>262</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>Moving Pictures</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>96742</hyperlink>
+        <hover>-</hover>
+        <onleft>5</onleft>
+        <onright>77</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(76)|Control.HasFocus(77)|Control.HasFocus(78)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 5</description>
+        <type>button</type>
+        <id>77</id>
+        <posX>322</posX>
+        <posY>68</posY>
+        <width>166</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>My Videos</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>6</hyperlink>
+        <hover>-</hover>
+        <onleft>76</onleft>
+        <onright>78</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(76)|Control.HasFocus(77)|Control.HasFocus(78)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control clrtype="Menu">
+        <description>Menu Button 6</description>
+        <type>button</type>
+        <id>78</id>
+        <posX>518</posX>
+        <posY>68</posY>
+        <width>150</width>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label>My Films</label>
+        <textcolor>ffffffff</textcolor>
+        <colordiffuse>ffffffff</colordiffuse>
+        <textcolorNoFocus>90cccccc</textcolorNoFocus>
+        <font>font16BC</font>
+        <hyperlink>7986</hyperlink>
+        <hover>-</hover>
+        <onleft>77</onleft>
+        <onright>2</onright>
+        <onup>61700</onup>
+        <ondown>50</ondown>
+        <animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+        <visible allowhiddenfocus="true">Control.HasFocus(76)|Control.HasFocus(77)|Control.HasFocus(78)+!Control.IsVisible(12398756)</visible>
+    </control>
+
+    <control>
+        <description>Next Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>1254</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>next.arrow.png</texture>
+        <visible>Control.HasFocus(76)|Control.HasFocus(77)|Control.HasFocus(78)</visible>
+    </control>
+
+    <control>
+        <description>Previous Button</description>
+        <id>0</id>
+        <type>image</type>
+        <posX>0</posX>
+        <posY>74</posY>
+        <width>26</width>
+        <height>28</height>
+        <texture>previous.arrow.png</texture>
+        <visible>Control.HasFocus(76)|Control.HasFocus(77)|Control.HasFocus(78)</visible>
+    </control>
+
+
+
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+			<animation effect="slide" time="250" end="800,0">WindowClose</animation>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<control>
+					<description>listcontrol</description>
+					<type>listcontrol</type>
+					<id>50</id>
+					<scrollOffset>4</scrollOffset>
+					<posY>116</posY>
+					<posX>866</posX>
+					<height>375</height>
+					<width>390</width>
+					<spinPosY>800</spinPosY>
+					<spinPosX>1400</spinPosX>
+					<textXOff>16</textXOff>
+					<textYOff>0</textYOff>
+					<textureFocus>playlist_sub_focus.png</textureFocus> 
+					<textureNoFocus>playlist_sub_nofocus.png</textureNoFocus> 
+					<textureUp>-</textureUp>
+					<textureDown>-</textureDown>
+					<spinCanFocus>no</spinCanFocus>
+					<font>font16</font>			
+					<textureHeight>35</textureHeight> 	
+					<textcolor>D8D8BF</textcolor>	
+					<onleft>2</onleft>
+					<onright>2</onright>
+					<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->	
+					<unfocusedAlpha>250</unfocusedAlpha>
+					<dimColor>ffffffff</dimColor>
+					<textcolor>ffffffff</textcolor>
+					<selectedColor>ffE5F5FF</selectedColor>	
+					<shadedColor>ffffffff</shadedColor>
+					<playedColor>ffffffff</playedColor>
+					<textcolor2>ffffffff</textcolor2>
+					<textcolor3>ffffffff</textcolor3>
+					<colordiffuse>ffffffff</colordiffuse>
+					<remoteColor>ffcccccc</remoteColor>		
+					<spaceBetweenItems>-1</spaceBetweenItems>
+				</control>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<posX>275</posX>
+					<posY>123</posY>
+					<width>990</width>
+					<height>400</height>
+					<spinPosX>2000</spinPosX>
+					<spinPosY>720</spinPosY>
+					<spinColor>ffcccccc</spinColor> 
+					<textureWidth>110</textureWidth>
+					<textureHeight>161</textureHeight>
+					<itemWidth>110</itemWidth>
+					<itemHeight>161</itemHeight>
+					<thumbWidth>110</thumbWidth>
+					<thumbHeight>161</thumbHeight>
+					<thumbPosX>0</thumbPosX>
+					<thumbPosY>0</thumbPosY>                                                
+					<imageFolderFocus>-</imageFolderFocus>              
+					<imageFolder>-</imageFolder> 
+					<imageFolderFocus>-</imageFolderFocus>          
+					<imageFolder>-</imageFolder> 
+					<font>font14</font>
+					<downloadColor>ffFFFFFFFF</downloadColor>
+					<remoteColor>ffFFFFFFFF</remoteColor>
+					<textureWidthBig>116</textureWidthBig>
+					<textureHeightBig>170</textureHeightBig>
+					<itemWidthBig>116</itemWidthBig>
+					<itemHeightBig>170</itemHeightBig>                                        
+					<thumbWidthBig>116</thumbWidthBig>
+					<thumbHeightBig>170</thumbHeightBig>
+					<thumbPosXBig>0</thumbPosXBig>
+					<thumbPosYBig>0</thumbPosYBig>
+					<thumbZoom>no</thumbZoom>
+					<enableFocusZoom>no</enableFocusZoom>
+					<keepaspectratio>no</keepaspectratio> 
+					<showFrame>true</showFrame>
+					<frameNoFocus>-</frameNoFocus> 
+					<frameFocus>poster.thumb.frame.png</frameFocus>
+					<onleft>2</onleft>
+					<onright>2</onright>      
+					<unfocusedAlpha>250</unfocusedAlpha>            
+					<scrollOffset>1</scrollOffset>
+					<zoomXPixels>18</zoomXPixels>
+					<zoomYPixels>26</zoomYPixels>  
+				</control>    
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<onup>2</onup>
+					<ondown>2</ondown>
+					<dimColor>90ffffff</dimColor>		
+					<posX>40</posX>
+					<posY>180</posY>
+					<spinPosX>1400</spinPosX>
+					<spinPosY>680</spinPosY>
+					<scrollOffset>3</scrollOffset>
+					<width>1280</width>					
+					<height>576</height>
+					<thumbWidth>131</thumbWidth>
+					<thumbHeight>192</thumbHeight>
+					<thumbPosX>10</thumbPosX>
+					<thumbPosY>9</thumbPosY>        
+					<itemWidth>175</itemWidth>
+					<itemHeight>285</itemHeight>
+					<textureWidth>149</textureWidth>
+					<textureHeight>265</textureHeight>		  
+					<imageFolderFocus>-</imageFolderFocus> 
+					<frame>poster_frame_rounder_corners_flip.png</frame>
+					<frameFocus>poster_frame_rounder_corners_flip_focus.png</frameFocus>
+					<thumbs flipY="true" diffuse="diffuseoverlay.png"/>
+					<InfoImage>-</InfoImage>
+					<background>-</background>
+					<showFrame>yes</showFrame>
+					<showFolder>no</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>		  		  
+					<unfocusedAlpha>255</unfocusedAlpha>	  
+					<thumbAnimation effect="zoom" tween="back" acceleration="-4" easing="out"  start="100,100" reversible="false" end="130,130" center="0,325" time="450">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="130,130"  reversible="false" end="100,100" center="0,290" time="200">unfocus</thumbAnimation>		  
+					<animation effect="slide" start="1350,0" time="1200" acceleration="-0.9" reversible="false">focus</animation>
+					<animation effect="slide" end="-1350,0" time="1400" acceleration="0.5" reversible="false">unfocus</animation>	
+				</control>
+				<control>
+					<description>playlist listcontrol</description>
+					<type>playlistcontrol</type>
+					<id>50</id>
+					<scrollOffset>2</scrollOffset>
+				</control>
+			</control>
+		</control>
+
+	</controls>
+</window>

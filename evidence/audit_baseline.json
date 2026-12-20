@@ -1,0 +1,608 @@
+{
+  "skin": "C:\\OpenCode\\CLR\\tree\\skin\\CLR",
+  "blocking": [
+    {
+      "kind": "missing-import",
+      "target": "common.overlays2.xml",
+      "files": [
+        "MPmaxdome_leaflet.xml"
+      ]
+    },
+    {
+      "kind": "missing-import",
+      "target": "common.window1.xml",
+      "files": [
+        "mytvcompress.xml",
+        "mytvcompressauto.xml",
+        "mytvcompresssettings.xml",
+        "mytvcompressstatus.xml"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "kind": "duplicate-id",
+      "id": "1",
+      "files": [
+        "4tr_home.xml",
+        "mytvhome.xml",
+        "mytvhomeserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "30",
+      "files": [
+        "4tr_radiohome.xml",
+        "myradio.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "34",
+      "files": [
+        "myhomeplugins.xml",
+        "myplugins.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "510",
+      "files": [
+        "globalsearch.music.details.xml",
+        "mymusicplayingnow.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "600",
+      "files": [
+        "4tr_tvguide.xml",
+        "mytvguide.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "601",
+      "files": [
+        "mytvscheduler.xml",
+        "mytvschedulerserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "603",
+      "files": [
+        "4tr_recordedtv.xml",
+        "mytvrecordedtv.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "748",
+      "files": [
+        "4tr_programinfo.xml",
+        "mytvprogram.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "759",
+      "files": [
+        "4tr_recordedtvinfo.xml",
+        "mytvrecordedinfo.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "762",
+      "files": [
+        "4tr_radioguide.xml",
+        "myradioguide.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "5681",
+      "files": [
+        "mp-mytorrents_torrentlog.xml",
+        "mp-mytorrents_torrentrss.xml",
+        "mp-mytorrents_torrentsearch.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "10099",
+      "files": [
+        "mynetflix.xml",
+        "mynetflixdetails.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "23371",
+      "files": [
+        "mpmaxdome_co.xml",
+        "mpmaxdome_ov.xml"
+      ]
+    }
+  ],
+  "unresolved_textures": {
+    "Films_DD.png": [
+      "MesFilmsDetail.xml"
+    ],
+    "LCD.png": [
+      "myteletext.xml",
+      "myyoutube.xml"
+    ],
+    "Logo_background.png": [
+      "MyHexxagon.xml"
+    ],
+    "Logos\\AudioCodecs\\wms.png": [
+      "mymusicgenres.xml",
+      "mymusicsongs.xml"
+    ],
+    "NowPlayingBg.png": [
+      "MyWorldmapSearchResults.xml"
+    ],
+    "VisualizationTrackInfo.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "WMprogressDummy.png": [
+      "MyWorldMap.xml"
+    ],
+    "\\Minesweeper\\Board\\topleftcorner.jpg": [
+      "MyMinesweeper.xml"
+    ],
+    "album_background_focus.png": [
+      "mytvcompress.xml",
+      "mytvcompressstatus.xml",
+      "mytvconflicts.xml",
+      "mytvpriorities.xml"
+    ],
+    "album_background_nofocus.png": [
+      "mytvcompress.xml",
+      "mytvcompressstatus.xml",
+      "mytvconflicts.xml",
+      "mytvpriorities.xml"
+    ],
+    "album_preview_thumb_background.png": [
+      "MyMusicCoverArtGrabberResults.xml"
+    ],
+    "amazonlogo.png": [
+      "MyMusicCoverArtGrabberProgress.xml",
+      "MyMusicCoverArtGrabberResults.xml"
+    ],
+    "background_default.png": [
+      "IFC_Settings.xml",
+      "JustinTV.xml",
+      "Mastermind.xml",
+      "MusicVids.xml",
+      "MyChess.xml",
+      "MyConnect4.xml",
+      "MyDailyComics.xml",
+      "MyFrustration.xml",
+      "MyHexxagon.xml",
+      "MyMinesweeper.xml",
+      "MyMusicCoverArtGrabberResults.xml",
+      "MySimon.xml",
+      "MyYahtzee.xml",
+      "mvids.xml",
+      "myClickMania.xml",
+      "myProgramsAlt.xml",
+      "mynumberplace.xml",
+      "myprograms.xml",
+      "mytetris.xml",
+      "mytvtuningdetails.xml",
+      "myyoutube.xml"
+    ],
+    "background_wall.png": [
+      "MesFilms.xml"
+    ],
+    "basic_button_focus.png": [
+      "MusicMenu.xml"
+    ],
+    "basic_button_nofocus.png": [
+      "MusicMenu.xml"
+    ],
+    "bg_button2_focus.png": [
+      "MyFrustration.xml",
+      "MyYahtzee.xml"
+    ],
+    "bg_button2_nofocus.png": [
+      "MyFrustration.xml",
+      "MyYahtzee.xml"
+    ],
+    "bg_button_nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "bg_button_vertical.png": [
+      "MyYahtzee.xml"
+    ],
+    "bg_facade_line_nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "black.bmp": [
+      "MyWorldmapSearchResults.xml",
+      "VideoEditorCompressSettings.xml"
+    ],
+    "black_transp_overlay.png": [
+      "MyWorldmapSearch.xml"
+    ],
+    "bottom_overlay.png": [
+      "JustinTV.xml",
+      "MesFilms.xml",
+      "myProgramsAlt.xml",
+      "myprograms.xml",
+      "myyoutube.xml"
+    ],
+    "button_long_bg.png": [
+      "wizard_general.xml",
+      "wizard_welcome.xml"
+    ],
+    "calibration_bar.png": [
+      "musicVisualisation.xml",
+      "slideshow.xml"
+    ],
+    "check-box.png": [
+      "MyMusicCoverArtGrabberProgress.xml",
+      "wizard_tvcard_dvbs_LNB2.xml"
+    ],
+    "check-boxNF.png": [
+      "MyMusicCoverArtGrabberProgress.xml",
+      "wizard_tvcard_dvbs_LNB2.xml"
+    ],
+    "clock_menu_bg.png": [
+      "HTPCInfo.xml",
+      "JustinTV.xml",
+      "MesFilms.xml",
+      "MyNetFlix.xml",
+      "MyWorldmapMenu.xml",
+      "MyWorldmapSearch.xml",
+      "ShoutcastDirectoryListView.xml",
+      "mpNZB.xml",
+      "myEarthTv.xml",
+      "myProgramsAlt.xml",
+      "myprograms.xml",
+      "myyoutube.xml",
+      "spotymp.browse.xml",
+      "spotymp.playlist.xml",
+      "spotymp.playqueue.xml"
+    ],
+    "coverart_logo.png": [
+      "MyMusicCoverArtGrabberProgress.xml"
+    ],
+    "dialog_background.png": [
+      "File Explorer_dialog.xml",
+      "File Explorer_modulepreview.xml",
+      "File Explorer_musicpreview.xml",
+      "MesFilmsDialogRating.xml",
+      "SysInfo.xml",
+      "mytvNoSignal.xml"
+    ],
+    "dialog_schedule_rec.png": [
+      "DialogDateTime.xml",
+      "TVCropSettings.xml"
+    ],
+    "dialogue_shutdown_focus.png": [
+      "DialogMenuBottomRight.xml",
+      "MPmaxdome_pin.xml",
+      "TVCropSettings.xml"
+    ],
+    "dialogue_shutdown_nofocus.png": [
+      "DialogMenuBottomRight.xml",
+      "MPmaxdome_pin.xml",
+      "TVCropSettings.xml"
+    ],
+    "drop_down_menu_bg.png": [
+      "HTPCInfo.xml",
+      "JustinTV.xml",
+      "MyNetFlix.xml",
+      "myEarthTv.xml",
+      "spotymp.browse.xml",
+      "spotymp.playlist.xml",
+      "spotymp.playqueue.xml"
+    ],
+    "dvdframe.png": [
+      "MesFilmsDetail.xml",
+      "myProgramsAlt.xml"
+    ],
+    "exiticon.png": [
+      "topbarhome.xml"
+    ],
+    "exiticon_nofocus.png": [
+      "topbarhome.xml"
+    ],
+    "folder_focus.png": [
+      "references.xml"
+    ],
+    "hexagon_logo.png": [
+      "MyHexxagon.xml"
+    ],
+    "hiddenmenu_right.png": [
+      "myextensions.xml"
+    ],
+    "hover_lastFM.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_musicvideo.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_my music_shares.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_my plugins.png": [
+      "myextensions.xml"
+    ],
+    "hover_my radio.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_my tv.png": [
+      "wizard_tvcard_ATSC_scan.xml",
+      "wizard_tvcard_analog_city.xml",
+      "wizard_tvcard_analog_country.xml",
+      "wizard_tvcard_analog_country2.xml",
+      "wizard_tvcard_analog_imported.xml",
+      "wizard_tvcard_analog_rename.xml",
+      "wizard_tvcard_analog_renameradio.xml",
+      "wizard_tvcard_analog_scan.xml",
+      "wizard_tvcard_analog_scanradio.xml",
+      "wizard_tvcard_dvbc_country.xml",
+      "wizard_tvcard_dvbc_scan.xml",
+      "wizard_tvcard_dvbs_LNB1.xml",
+      "wizard_tvcard_dvbs_LNB2.xml",
+      "wizard_tvcard_dvbs_LNB3.xml",
+      "wizard_tvcard_dvbs_scan.xml",
+      "wizard_tvcard_dvbt_country.xml",
+      "wizard_tvcard_dvbt_scan.xml",
+      "wizard_tvcards_detected.xml"
+    ],
+    "hover_playingNow.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_remote.png": [
+      "wizard_remote_control.xml"
+    ],
+    "icon-folder.png": [
+      "references.xml"
+    ],
+    "jtvsearchBlock.PNG": [
+      "JustinTV.xml"
+    ],
+    "logo_crossfade.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "logo_fastforward.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "logo_gap.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "logo_gapless.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "logo_pause.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "logo_play.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "logo_rewind.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "logo_stop.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "mainoverlay.png": [
+      "myextensions.xml"
+    ],
+    "mediaslayer_bg.png": [
+      "MP-MyTorrents.common.overlay.xml"
+    ],
+    "menu_configuration_bg.png": [
+      "IFC_Settings.xml"
+    ],
+    "menu_list_nofocus.png": [
+      "references.xml"
+    ],
+    "menu_slide_background.png": [
+      "SysInfo.xml"
+    ],
+    "missing_coverart.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "mouse_left_horizontal.png": [
+      "common.facade.music.xml",
+      "common.facade.pictures.xml",
+      "common.facade.video.xml",
+      "movingpictures.common.facade.xml",
+      "references.xml"
+    ],
+    "mouse_left_vertical.png": [
+      "references.xml"
+    ],
+    "mouse_right_horizontal.png": [
+      "common.facade.music.xml",
+      "common.facade.pictures.xml",
+      "common.facade.video.xml",
+      "movingpictures.common.facade.xml",
+      "references.xml"
+    ],
+    "mouse_right_vertical.png": [
+      "references.xml"
+    ],
+    "movie.png": [
+      "myyoutube.xml"
+    ],
+    "movie_detail_bg.png": [
+      "MesFilmsDetail.xml"
+    ],
+    "movieinfo_logo.png": [
+      "DialogVideoArtistInfo.xml",
+      "myProgramsAltFileInfo.xml"
+    ],
+    "moving_picture_bg_list.png": [
+      "MesFilms.xml"
+    ],
+    "movpic_tv_overlay_filmstrip.png": [
+      "myProgramsAlt.xml",
+      "myprograms.xml",
+      "myyoutube.xml"
+    ],
+    "music_filmstrip_overlay.png": [
+      "spotymp.browse.xml"
+    ],
+    "music_frame_shadow_small.png": [
+      "spotymp.playlist.xml"
+    ],
+    "music_main_bg.png": [
+      "spotymp.browse.xml"
+    ],
+    "myhexagon_small.png": [
+      "MyHexxagon.xml"
+    ],
+    "netflix_bg.png": [
+      "MyNetFlix.xml"
+    ],
+    "no99.png": [
+      "mytetris.xml"
+    ],
+    "nzb_bg.png": [
+      "HTPCInfo.xml",
+      "mpNZB.xml"
+    ],
+    "onlinevids_bg.png": [
+      "myProgramsAlt.xml",
+      "myprograms.xml",
+      "myyoutube.xml"
+    ],
+    "osd_dialog.png": [
+      "myonlinevideosOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_progress_back.png": [
+      "mytvNoSignal.xml"
+    ],
+    "osd_progress_background.png": [
+      "DialogFile.xml",
+      "MyMusicCoverArtGrabberProgress.xml",
+      "mytvhome.xml",
+      "radiotimenowplaying.xml"
+    ],
+    "panel_focus.png": [
+      "myClickMania.xml"
+    ],
+    "playback_background.png": [
+      "JustinTV.details.xml",
+      "wizard_tvcard_analog_rename.xml",
+      "wizard_tvcard_analog_renameradio.xml",
+      "wizard_tvcard_analog_scan.xml",
+      "wizard_tvcard_analog_scanradio.xml"
+    ],
+    "poster_frame_shadow_big.png": [
+      "MesFilms.xml"
+    ],
+    "radiotime_bg.png": [
+      "ShoutcastDirectoryListView.xml"
+    ],
+    "small_button_focus.png": [
+      "DialogFile.xml",
+      "File Explorer_modulepreview.xml",
+      "File Explorer_musicpreview.xml",
+      "MPmaxdome_orderdlg.xml",
+      "wizard_welcome.xml"
+    ],
+    "small_button_nofocus.png": [
+      "DialogFile.xml",
+      "File Explorer_modulepreview.xml",
+      "File Explorer_musicpreview.xml",
+      "MPmaxdome_orderdlg.xml",
+      "wizard_welcome.xml"
+    ],
+    "streamed_overlay.png": [
+      "mytvhome.xml"
+    ],
+    "streamed_submenu_bg.png": [
+      "mytvhome.xml"
+    ],
+    "svtplay_bg.png": [
+      "NrkBrowser.xml"
+    ],
+    "television_logo.png": [
+      "4TR_Active.xml",
+      "4TR_RecordedRadio.xml",
+      "4TR_RecordedTv.xml",
+      "myteletext.xml",
+      "mytvconflicts.xml",
+      "mytvpriorities.xml",
+      "mytvschedulerserverSearch.xml"
+    ],
+    "thumb_rounded_flip.png": [
+      "NrkBrowser.xml"
+    ],
+    "thumbs\\ars_article.png": [
+      "myrss.xml"
+    ],
+    "togglebuttonmini-on-focus.png": [
+      "MyYahtzee.xml"
+    ],
+    "togglebuttonmini-on-nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "tv_background.png": [
+      "mytvhome.xml"
+    ],
+    "tv_frame.png": [
+      "VideoEditorCutScreen.xml"
+    ],
+    "tvshows_bg.jpg": [
+      "mytvhome.xml"
+    ],
+    "video.action.forbidden.png": [
+      "myonlinevideosFullScreen.xml",
+      "videoFullScreen.xml"
+    ],
+    "video_poster_mask.png": [
+      "common.facade.music.xml",
+      "common.facade.video.xml",
+      "movingpictures.common.facade.xml"
+    ],
+    "vignette.png": [
+      "MesFilms.xml"
+    ]
+  },
+  "unknown_fonts": {
+    "dingbats": [
+      "mytvFullScreen.xml"
+    ],
+    "font101": [
+      "Mastermind.xml",
+      "MyHexxagon.xml",
+      "MySimon.xml"
+    ],
+    "font28": [
+      "ShowTimesGUI.xml"
+    ]
+  },
+  "counts": {
+    "xml": 313,
+    "window_ids": 241,
+    "fonts": 19,
+    "unresolved_textures": 105,
+    "unknown_fonts": 3,
+    "blocking": 2,
+    "warnings": 13
+  }
+}

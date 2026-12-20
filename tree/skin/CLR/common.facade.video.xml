@@ -1,0 +1,603 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view
+-->
+<window>
+	<controls>
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>	  
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+			<id>50</id>
+			<control>
+				<description>Movie List</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<posY>116</posY>
+				<posX>866</posX>
+				<height>375</height>
+				<width>390</width>
+				<spinPosX>1260</spinPosX>
+				<spinPosY>690</spinPosY>
+				<textXOff>16</textXOff>
+				<textYOff>0</textYOff>
+				<textureFocus>playlist_sub_focus.png</textureFocus> 
+				<textureNoFocus>playlist_sub_nofocus.png</textureNoFocus> 
+				<textureUp>-</textureUp>
+				<textureDown>-</textureDown>
+				<spinCanFocus>no</spinCanFocus>
+				<font>font16</font>			
+				<textureHeight>35</textureHeight> 	
+				<textcolor>D8D8BF</textcolor>	
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->	
+				<unfocusedAlpha>250</unfocusedAlpha>
+				<spinColor>ffcccccc</spinColor>
+				<dimColor>ffcccccc</dimColor>
+				<textcolor>ffffffff</textcolor>
+				<selectedColor>ffcccccc</selectedColor>	
+				<shadedColor>ffcccccc</shadedColor>
+				<playedColor>ffcccccc</playedColor>
+				<textcolor2>ffcccccc</textcolor2>
+				<textcolor3>ffcccccc</textcolor3>
+				<colordiffuse>ffcccccc</colordiffuse>	
+				<remoteColor>ffcccccc</remoteColor>
+				<downloadColor>ffcccccc</downloadColor>		
+				<spaceBetweenItems>-1</spaceBetweenItems>
+			</control>
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>275</posX>
+				<posY>123</posY>
+				<width>990</width>
+				<height>400</height>
+				<spinPosX>1260</spinPosX>
+				<spinPosY>690</spinPosY>
+				<spinColor>ffcccccc</spinColor> 
+				<textureWidth>110</textureWidth>
+				<textureHeight>161</textureHeight>
+				<itemWidth>110</itemWidth>
+				<itemHeight>161</itemHeight>
+				<thumbWidth>110</thumbWidth>
+				<thumbHeight>161</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>                                                
+				<imageFolderFocus>-</imageFolderFocus>              
+				<imageFolder>-</imageFolder> 
+				<imageFolderFocus>-</imageFolderFocus>          
+				<imageFolder>-</imageFolder> 
+				<font>font14</font>
+				<downloadColor>ffFFFFFFFF</downloadColor>
+				<remoteColor>ffFFFFFFFF</remoteColor>
+				<textureWidthBig>116</textureWidthBig>
+				<textureHeightBig>170</textureHeightBig>
+				<itemWidthBig>116</itemWidthBig>
+				<itemHeightBig>170</itemHeightBig>                                        
+				<thumbWidthBig>116</thumbWidthBig>
+				<thumbHeightBig>170</thumbHeightBig>
+				<thumbPosXBig>0</thumbPosXBig>
+				<thumbPosYBig>0</thumbPosYBig>
+				<thumbZoom>no</thumbZoom>
+				<enableFocusZoom>no</enableFocusZoom>
+				<keepaspectratio>no</keepaspectratio> 
+				<showFrame>true</showFrame>
+				<frameNoFocus>-</frameNoFocus> 
+				<frameFocus>poster.thumb.frame.png</frameFocus>
+				<onleft>2</onleft>
+				<onright>2</onright>      
+				<unfocusedAlpha>250</unfocusedAlpha>            
+				<scrollOffset>1</scrollOffset>
+				<zoomXPixels>18</zoomXPixels>
+				<zoomYPixels>26</zoomYPixels>   	
+				<spinColor>ffcccccc</spinColor>				
+			</control>
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<id>50</id>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<dimColor>90ffffff</dimColor>		
+				<posX>40</posX>
+				<posY>180</posY>
+				<spinPosX>1260</spinPosX>
+				<spinPosY>690</spinPosY>
+				<scrollOffset>3</scrollOffset>
+				<width>1280</width>					
+				<height>576</height>
+				<thumbWidth>131</thumbWidth>
+				<thumbHeight>192</thumbHeight>
+				<thumbPosX>10</thumbPosX>
+				<thumbPosY>9</thumbPosY>        
+				<itemWidth>175</itemWidth>
+				<itemHeight>285</itemHeight>
+				<textureWidth>149</textureWidth>
+				<textureHeight>265</textureHeight>		  
+				<imageFolderFocus>-</imageFolderFocus> 
+				<frame>poster_frame_rounder_corners_flip.png</frame>
+				<frameFocus>poster_frame_rounder_corners_flip_focus.png</frameFocus>
+				<thumbs flipY="true" diffuse="diffuseoverlay.png"/>
+				<InfoImage>-</InfoImage>
+				<background>-</background>
+				<showFrame>yes</showFrame>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>		  		  
+				<unfocusedAlpha>255</unfocusedAlpha>
+				<spinColor>ffcccccc</spinColor>				
+				<thumbAnimation effect="zoom" tween="back" acceleration="-4" easing="out"  start="100,100" reversible="false" end="130,130" center="0,325" time="450">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="130,130"  reversible="false" end="100,100" center="0,290" time="200">unfocus</thumbAnimation>		  
+				<animation effect="slide" start="1350,0" time="1200" acceleration="-0.9" reversible="false">focus</animation>
+				<animation effect="slide" end="-1350,0" time="1400" acceleration="0.5" reversible="false">unfocus</animation>			
+			</control>
+			<control>
+				<description>playlist listcontrol</description>
+				<type>playlistcontrol</type>
+				<id>50</id>
+				<!--		        <posX>700</posX>
+      <posY>495</posY>
+      <width>570</width>
+      <height>260</height>-->
+				<posY>116</posY>
+				<posX>866</posX>
+				<height>375</height>
+				<width>400</width>
+				<onleft>2</onleft>
+				<onright>2</onright>		  
+				<textureHeight>30</textureHeight>
+				<itemHeight>30</itemHeight>
+				<textXOff>0</textXOff>
+				<textXOff2>340</textXOff2>
+				<font>font14</font>
+				<font2>font14</font2>
+				<textYOff>-3</textYOff>
+				<textYOff2>-3</textYOff2>
+				<IconYOff>1</IconYOff>
+				<PinIconYOff>1</PinIconYOff>		 
+				<spinPosX>1170</spinPosX>
+				<spinPosY>487</spinPosY>
+				<spinAlign>Right</spinAlign>
+				<spinColor>ffcccccc</spinColor>
+				<spinWidth>30</spinWidth>
+				<spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+				<textureDown>arrow_round_left_nofocus.png</textureDown>
+				<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+				<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+				<textureFocus>list_background_focus.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<spaceBetweenItems>-1</spaceBetweenItems>				
+				<upBtnYOffset>-10</upBtnYOffset>
+				<downBtnYOffset>-10</downBtnYOffset>
+				<deleteBtnYOffset>-10</deleteBtnYOffset>	  
+				<!--		  		  		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>
+		<textcolor>ffffffff</textcolor>
+		<textcolor2>ffffffff</textcolor2>
+		 <colordiffuse>ffffffff</colordiffuse>
+	-->
+				<shadedColor>20ffffff</shadedColor>
+				<selectedColor>ffffffff</selectedColor>
+				<playedColor>ffffffff</playedColor>
+				<textcolor>90cccccc</textcolor>
+				<textcolor2>90cccccc</textcolor2>
+				<textcolor3>90cccccc</textcolor3>
+				<colordiffuse>90cccccc</colordiffuse>
+				<remoteColor>ffffffff</remoteColor>
+				<downloadColor>ffffffff</downloadColor>		  
+				<scrollOffset>2</scrollOffset>	
+				<unfocusedAlpha>250</unfocusedAlpha>
+				<upBtnWidth>18</upBtnWidth>
+				<downBtnWidth>18</downBtnWidth>
+				<deleteBtnWidth>18</deleteBtnWidth>
+				<upBtnHeight>42</upBtnHeight>
+				<downBtnHeight>42</downBtnHeight>
+				<deleteBtnHeight>42</deleteBtnHeight>
+				<upBtnXOffset>349</upBtnXOffset>
+				<downBtnXOffset>367</downBtnXOffset>
+				<deleteBtnXOffset>385</deleteBtnXOffset>
+				<spinPosX>1260</spinPosX>
+				<spinPosY>690</spinPosY>
+				<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->
+				<!--          <itemWidth>28</itemWidth>
+          <itemHeight>28</itemHeight>
+          <IconXOff>1</IconXOff>
+          <IconYOff>1</IconYOff>		  -->
+			</control>		
+			<control>
+				<description>Cover Flow view</description>
+				<type>coverflow</type>
+				<colordiffuse>90ffffff</colordiffuse>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<posX>0</posX>
+				<posY>200</posY>
+				<width>1280</width>
+				<height>720</height>
+				<onup>2</onup>
+				<onleft>2</onleft>
+				<selectedCard>0</selectedCard>
+				<cardWidth>250</cardWidth>
+				<cardHeight>360</cardHeight>
+				<angle>45.0</angle>
+				<sideShift>220.0</sideShift>
+				<sideGap>150.0</sideGap>
+				<sideDepth>250.0</sideDepth>
+				<offsetY>0.0</offsetY>
+				<selectedOffsetY>0.0</selectedOffsetY>
+				<speed>8.0</speed>
+				<backgroundHeight>250</backgroundHeight>
+				<backgroundWidth>1280</backgroundWidth>
+				<backgroundX>0</backgroundX>
+				<backgroundY>470</backgroundY>
+				<backgroundDiffuse>FF000000</backgroundDiffuse>
+				<background>background2.png</background>
+				<showBackground>yes</showBackground>
+				<foregroundHeight>720</foregroundHeight>
+				<foregroundWidth>1280</foregroundWidth>
+				<foregroundX>0</foregroundX>
+				<foregroundY>0</foregroundY>
+				<foregroundDiffuse>FF000000</foregroundDiffuse>
+				<foreground>coverflow_foreground.png</foreground>
+				<showForeground>no</showForeground>
+				<showFrame>yes</showFrame>
+				<frame>Picture_cover2.png</frame>
+				<frameFocus>Picture_cover2.png</frameFocus>
+				<frameWidth>250</frameWidth>
+				<frameHeight>360</frameHeight>
+				<spinSpeed>8.0</spinSpeed>
+				<unfocusedAlpha>FF</unfocusedAlpha>
+				<folderPrefix>[</folderPrefix>
+				<folderSuffix>]</folderSuffix>
+				<font1>font13</font1>
+				<font2>font10</font2>
+				<label1>#title</label1>
+				<label2>#genre</label2>
+				<textColor>FFFFFFFF</textColor>
+				<remoteColor>FFFF0000</remoteColor>
+				<playedColor>FFA0D0FF</playedColor>
+				<downloadColor>FF00FF00</downloadColor>
+				<selectedColor>FFFFFFFF</selectedColor>
+				<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->
+				<label1YOff>405</label1YOff>
+				<label2YOff>430</label2YOff>
+				<pageSize>5</pageSize>
+				<scrollbarBackground>bar_hor.png</scrollbarBackground>
+				<scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+				<scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+				<scrollbarYOff>455</scrollbarYOff>
+				<showScrollbar>yes</showScrollbar>
+				<cards flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_mask.png"/>
+				<subitems>
+					<subitem>
+						<![CDATA[
+                <controls>
+                  <control>
+                    <description>background</description>
+                    <type>image</type>
+                    <posX>0</posX>
+                    <posY>0</posY>
+                    <width>250</width>
+                    <height>360</height>
+                    <texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_mask.png">background2.png</texture>
+                  </control>
+
+                  <control>
+                    <description>Movie Details</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>10</posY>
+                    <width>210</width>
+                    <label>Movie Details</label>
+                    <font>font10</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+                  <control>
+                    <description>genre</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>40</posY>
+                    <width>210</width>
+                    <label>#genre</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+                  <control>
+                    <description>year</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>60</posY>
+                    <width>210</width>
+                    <label>#year</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+                  <control>
+                    <description>runtime</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>80</posY>
+                    <width>210</width>
+                    <label>#runtime min</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+                  <control>
+                    <description>rating</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>100</posY>
+                    <width>210</width>
+                    <label>#rating</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+                  <control>
+                    <description>votes</description>
+                    <type>label</type>
+                    <posX>50</posX>
+                    <posY>100</posY>
+                    <width>210</width>
+                    <label>(#votes votes)</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>Director</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>140</posY>
+                    <width>210</width>
+                    <label>Director</label>
+                    <font>font10</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>director</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>160</posY>
+                    <width>210</width>
+                    <label>#director</label>
+                    <font>font9</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>plot</description>
+                    <type>textboxscrollup</type>
+                    <posX>20</posX>
+                    <posY>180</posY>
+                    <width>210</width>
+                    <height>150</height>
+                    <label>#plot</label>
+                    <font>font9</font>
+                    <lineSpacing>1.2</lineSpacing>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+
+<!--
+
+                  <control>
+                    <description>cast</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>70</posY>
+                    <width>1000</width>
+                    <label>#cast</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+<visible>no</visible>
+                  </control>
+
+
+                  <control>
+                    <description>dvdlabel</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>90</posY>
+                    <width>1000</width>
+                    <label>#dvdlabel</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+                  <control>
+                    <description>imdb number</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>110</posY>
+                    <width>1000</width>
+                    <label>#imdbnumber</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+                  <control>
+                    <description>file</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>130</posY>
+                    <width>1000</width>
+                    <label>#file</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+                     
+                  <control>
+                    <description>plot outline</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>170</posY>
+                    <width>1000</width>
+                    <label>#plotoutline</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+
+
+                  <control>
+                    <description>tagline</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>1000</posY>
+                    <width>1000</width>
+                    <label>#tagline</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+                  <control>
+                    <description>credits</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>250</posY>
+                    <width>1000</width>
+                    <label>#credits</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>thumb</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>270</posY>
+                    <width>1000</width>
+                    <label>#thumb</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>title</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>290</posY>
+                    <width>1000</width>
+                    <label>#title</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+
+                  <control>
+                    <description>mpaa rating</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>350</posY>
+                    <width>1000</width>
+                    <label>#mpaarating</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+
+                  <control>
+                    <description>watched</description>
+                    <type>label</type>
+                    <posX>20</posX>
+                    <posY>370</posY>
+                    <width>1000</width>
+                    <label>#iswatched</label>
+                    <font>font9</font>
+                    <align>left</align>
+                    <textcolor>FFFFFFFF</textcolor>
+                  </control>
+-->
+
+
+
+                  <control>
+                    <description>mpaa G</description>
+                    <type>image</type>
+                    <posX>20</posX>
+                    <posY>325</posY>
+                    <width>210</width>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <texture>logos/mpaa/large/mpaa_general.png</texture>
+                    <visible>string.contains(#mpaarating, Rated G)</visible>
+                  </control>
+                  <control>
+                    <description>mpaa PG</description>
+                    <type>image</type>
+                    <posX>20</posX>
+                    <posY>325</posY>
+                    <width>210</width>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <texture>logos/mpaa/large/mpaa_pg.png</texture>
+                    <visible>string.contains(#mpaarating, Rated PG)+!string.contains(#mpaarating, Rated PG-13)</visible>
+                  </control>
+                  <control>
+                    <description>mpaa PG-13</description>
+                    <type>image</type>
+                    <posX>20</posX>
+                    <posY>325</posY>
+                    <width>210</width>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <texture>logos/mpaa/large/mpaa_pg13.png</texture>
+                    <visible>string.contains(#mpaarating, Rated PG-13)</visible>
+                  </control>
+                  <control>
+                    <description>mpaa R</description>
+                    <type>image</type>
+                    <posX>20</posX>
+                    <posY>325</posY>
+                    <width>210</width>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <texture>logos/mpaa/large/mpaa_restricted.png</texture>
+                    <visible>string.contains(#mpaarating, Rated R)</visible>
+                  </control>
+                  <control>
+                    <description>mpaa NC17</description>
+                    <type>image</type>
+                    <posX>20</posX>
+                    <posY>325</posY>
+                    <width>210</width>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <texture>logos/mpaa/large/mpaa_nc17.png</texture>
+                    <visible>string.contains(#mpaarating, Rated NC-17)</visible>
+                  </control>
+
+                </controls>
+              ]]>
+					</subitem>
+				</subitems>
+			</control>	
+		</control>
+
+
+
+	</controls>
+
+</window>

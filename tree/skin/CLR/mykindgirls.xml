@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>74883884</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label:KindGirls</define>
+	<define>#header.hover:hover_my pictures.png</define>
+	<controls>
+
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>background.png</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+		</control>			
+
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.logo.png</texture>
+			<visible>!facadeview.list</visible>
+		</control>	
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.logo.list.png</texture>
+			<visible>facadeview.list</visible>
+		</control>	
+
+
+		<control>
+			<id>204</id>
+			<type>image</type>
+			<posX>727</posX>
+			<posY>502</posY>
+			<width>257</width>
+			<height>169</height>
+			<keepaspectratio>yes</keepaspectratio>	  
+			<zoom>yes</zoom>
+			<zoomfromtop>yes</zoomfromtop>	  
+			<centered>yes</centered>
+			<visible>no</visible>
+			<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  					 
+		</control>
+
+
+
+		<control>
+			<id>204</id>
+			<type>image</type>
+			<posX>13</posX>
+			<posY>503</posY>
+			<width>300</width>
+			<height>169</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>defaultPictureBig.png</texture>
+			<visible>no</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  
+		</control>
+
+
+		<!--MENU **********************************************-->
+
+		<import>basichome.menu.xml</import>
+
+		<control>
+			<description>Dummy Basichome Button</description>
+			<type>button</type>
+			<id>12398755</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>-</label>
+			<font>font12</font>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<onup>2</onup>
+			<ondown>2</ondown>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 0</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>30</posX>
+			<posY>68</posY>
+			<width>230</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>100</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>7</onleft>
+			<onright>7</onright>
+			<onup>61700</onup>
+			<ondown/>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(7)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 1</description>
+			<type>button</type>
+			<id>7</id>
+			<posX>290</posX>
+			<posY>68</posY>
+			<width>214</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>361</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<onup>61700</onup>
+			<ondown/>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(7)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control>
+			<description>Next Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>1254</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>next.arrow.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+			<visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(7)</visible>
+		</control>
+
+		<control>
+			<description>Previous Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>previous.arrow.png</texture>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  		
+			<visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(7)</visible>
+		</control>
+
+
+
+		<import>common.facade.pictures.xml</import>
+
+		<import>common.overlays.xml</import>
+		<import>common.time.xml</import>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>4</posX>
+			<posY>7</posY>
+			<width>37</width>
+			<height>28</height>
+			<texture>MPLogo.png</texture>	  
+		</control>		
+
+		<control>
+			<description>Window Header Shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>46</posX>
+			<posY>2</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>FF333333</textcolor>
+			<label>Kindgirls</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>			
+
+		<control>
+			<description>Window Header</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>1</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>ffcccccc</textcolor>
+			<label>Kindgirls</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>		
+
+
+	</controls>
+</window>

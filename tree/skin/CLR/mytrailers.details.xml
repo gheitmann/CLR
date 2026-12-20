@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<controls>
+
+		<control>
+			<type>listcontrol</type>
+			<description>videolist</description>
+			<id>4</id>
+			<scrollOffset>4</scrollOffset>
+			<posY>116</posY>
+			<posX>866</posX>
+			<height>375</height>
+			<width>390</width>
+			<spinPosY>800</spinPosY>
+			<spinPosX>1400</spinPosX>
+			<textXOff>16</textXOff>
+			<textYOff>0</textYOff>
+			<textureFocus>playlist_sub_focus.png</textureFocus> 
+			<textureNoFocus>playlist_sub_nofocus.png</textureNoFocus> 
+			<textureUp>-</textureUp>
+			<textureDown>-</textureDown>
+			<spinCanFocus>no</spinCanFocus>
+			<font>font16</font>			
+			<textureHeight>35</textureHeight> 	
+			<textcolor>D8D8BF</textcolor>	
+			<onleft>4</onleft>
+			<onright>4</onright>
+			<!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->	
+			<unfocusedAlpha>250</unfocusedAlpha>
+			<dimColor>ffffffff</dimColor>
+			<textcolor>ffffffff</textcolor>
+			<selectedColor>ffE5F5FF</selectedColor>	
+			<shadedColor>ffffffff</shadedColor>
+			<playedColor>ffffffff</playedColor>
+			<textcolor2>ffffffff</textcolor2>
+			<textcolor3>ffffffff</textcolor3>
+			<colordiffuse>ffffffff</colordiffuse>
+			<remoteColor>ffcccccc</remoteColor>		
+			<spaceBetweenItems>-1</spaceBetweenItems>           
+			<visible>!Control.IsVisible(50)</visible>
+		</control>
+
+		<control>
+			<description>Video Published shadow</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>871</posX>
+			<posY>486</posY>
+			<width>370</width>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>FF333333</textcolor>
+			<label>Published on #MyTrailers.Video.Published</label>  
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>		
+
+		<control>
+			<description>Video Published Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>870</posX>
+			<posY>485</posY>
+			<width>370</width>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>ffffffff</textcolor>
+			<label>Published on #MyTrailers.Video.Published</label>    
+			<visible>!Control.IsVisible(50)</visible>			
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>			
+
+		<control>       
+			<description>Video Description</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>800</posX>
+			<posY>250</posY>
+			<width>420</width>        
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font12</font>
+			<label>#MyTrailers.Video.Description</label>
+			<visible>no</visible>        
+		</control>
+
+		<control>
+			<description>Video image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>800</posX>
+			<posY>480</posY>
+			<width>400</width>
+			<height>225</height>
+			<texture>#MyTrailers.Video.Image</texture>
+			<visible>no</visible> 
+			<keepaspectratio>yes</keepaspectratio>
+		</control>				
+
+		<!-- MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Title shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>376</posX>
+			<posY>486</posY>
+			<width>470</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#MyTrailers.Details.Title</label>
+			<visible>player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>485</posY>
+			<width>470</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#MyTrailers.Details.Title</label>
+			<visible>player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>540</posY>
+			<width>470</width>	  
+			<height>175</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-------------------------------</seperator>
+			<font>font14</font>
+			<textalign>left</textalign>
+			<label>#MyTrailers.Details.Description</label>
+			<visible>player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<!-- NO MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>defaultposter.png</texture>	  
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>21</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>#MyTrailers.Details.Poster</texture>    
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+		</control>
+
+		<control>
+			<id>23</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>482</posY>
+			<width>170</width>
+			<height>242</height>
+			<texture>poster_frame_rounder_corners.png</texture>
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+		</control>
+
+		<control>
+			<description>Title shadow </description>
+			<type>label</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>486</posY>
+			<width>660</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#MyTrailers.Details.Title</label>
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>485</posY>
+			<width>660</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#MyTrailers.Details.Title</label>
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>540</posY>
+			<width>700</width>	  
+			<height>175</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-------------------------------</seperator>
+			<font>font14</font>
+			<textalign>left</textalign>
+			<label>#MyTrailers.Details.Description</label>
+			<visible>!player.hasmedia+!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<!-- DETAILS ***************************** -->		
+		<control>
+			<description>Movie Detail shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>536</posY>
+			<width>480</width>
+			<textcolor>FF333333</textcolor>   
+			<font>font18</font>
+			<label>#SkinTranslation.Translations.MovieDetails.Label</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Movie Detail</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>535</posY>
+			<width>480</width>
+			<textcolor>ffE5F5FF</textcolor>   
+			<font>font18</font>
+			<label>#SkinTranslation.Translations.MovieDetails.Label</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Year Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>569</posY>
+			<width>480</width>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>Releasedate</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Year Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>568</posY>
+			<width>480</width>
+			<textcolor>ffcccccc</textcolor>    
+			<font>font14</font>
+			<label>Releasedate</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Year Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>568</posY>
+			<width>235</width>
+			<textcolor>ffFFFFFF</textcolor>
+			<font>font14</font>
+			<label>#MyTrailers.Details.ReleaseDate</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Genre Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>594</posY>
+			<width>350</width>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>Genre</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Genre Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>593</posY>
+			<width>350</width>
+			<textcolor>ffcccccc</textcolor>        	  
+			<font>font14</font>
+			<label>Genre</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Genre Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>593</posY>
+			<width>235</width>
+			<textcolor>ffFFFFFF</textcolor>      	  
+			<font>font14</font>
+			<label>#MyTrailers.Details.Genre</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>619</posY>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Director</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>618</posY>
+			<textcolor>ffcccccc</textcolor>     
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Director</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>618</posY>
+			<width>235</width>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>    
+			<label>#MyTrailers.Details.Director</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Studio Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>644</posY>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Studio</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Studio Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>643</posY>
+			<textcolor>ffcccccc</textcolor>     
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Studio</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Studio Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>643</posY>
+			<width>235</width>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>     
+			<label>#MyTrailers.Details.Studio</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Cast Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>669</posY>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Cast</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Cast Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>668</posY>
+			<textcolor>ffcccccc</textcolor>     
+			<font>font14</font>
+			<label>#MyTrailers.Details.Label.Cast</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Cast Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>668</posY>
+			<width>235</width>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>     
+			<label>#MyTrailers.Details.Cast</label>
+			<visible>!Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+	</controls>
+</window>

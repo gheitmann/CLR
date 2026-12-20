@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>2004</id>
+	<defaultcontrol>2</defaultcontrol>
+	<controls>
+
+		<!-- NEEDED BUT HIDDEN -->
+		<control>
+			<description>play logo</description>
+			<type>image</type>
+			<id>3</id>
+			<posX>2000</posX>
+			<posY>647</posY>
+			<width>38</width>
+			<height>39</height>
+			<texture>logo_play.png</texture>
+		</control>
+		<control>
+			<description>Pause logo</description>
+			<type>image</type>
+			<id>4</id>
+			<posX>2000</posX>
+			<posY>647</posY>
+			<width>38</width>
+			<height>39</height>
+			<texture>logo_pause.png</texture>
+		</control>
+		<control>
+			<description>FF logo</description>
+			<type>image</type>
+			<id>7</id>
+			<posX>2000</posX>
+			<posY>647</posY>
+			<width>38</width>
+			<height>39</height>
+			<texture>logo_fastforward.png</texture>
+		</control>
+		<control>
+			<description>RW logo</description>
+			<type>image</type>
+			<id>8</id>
+			<posX>2000</posX>
+			<posY>647</posY>
+			<width>38</width>
+			<height>39</height>
+			<texture>logo_rewind.png</texture>
+		</control>
+		<control>
+			<description>Gap / Normal Icon</description>
+			<type>image</type>
+			<id>10</id>
+			<posX>2000</posX>
+			<posY>648</posY>
+			<width>43</width>
+			<height>27</height>
+			<texture>-</texture>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Gapless Icon</description>
+			<type>image</type>
+			<id>11</id>
+			<posX>2000</posX>
+			<posY>648</posY>
+			<width>43</width>
+			<height>27</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+		</control>
+		<control>
+			<description>Crossfade Icon</description>
+			<type>image</type>
+			<id>12</id>
+			<posX>2000</posX>
+			<posY>648</posY>
+			<width>43</width>
+			<height>27</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+		</control>
+		<control>
+			<description>play time label</description>
+			<type>label</type>
+			<id>2</id>
+			<posX>2000</posX>
+			<posY>647</posY>
+			<label>#currentplaytime</label>
+			<align>left</align>
+			<font>font10</font>
+			<textcolor>70ffffff</textcolor>
+		</control>	
+
+	</controls>
+
+</window>

@@ -1,0 +1,1122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view and all gui
+elements that should remain on screen during all or
+multiple view modes. 
+-->
+<window>
+	<id>96742</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+	<!-- 
+  This set of defines are read by the plug-in and used to determine aspects of it's behavior. These
+  are parameters to give the skinner a tiny bit more control over the presentation.
+  -->
+	<define>#largeicons.available:true</define>
+	<!-- true if this skin implements the largeicons view -->
+	<define>#largeicons.backdrop.used:true</define>
+	<!-- true if backdrop (fanart) should be displayed in this view -->
+	<define>#smallicons.available:true</define>
+	<!-- Set to true if this skin implements the smallicons view -->
+	<define>#smallicons.backdrop.used:true</define>
+	<!-- true if backdrop (fanart) should be displayed in this view -->
+	<define>#list.available:true</define>
+	<!-- Set to true if this skin implements the list view -->
+	<define>#list.backdrop.used:true</define>
+	<!-- true if backdrop (fanart) should be displayed in this view -->
+	<define>#filmstrip.available:true</define>
+	<!-- Set to true if this skin implements the filmstrip view -->
+	<define>#filmstrip.backdrop.used:true</define>
+	<!-- true if backdrop (fanart) should be displayed in this view -->
+	<define>#smalltitle.color:FF909090</define>
+
+	<!--DUMMY CONTROLL FOR WINDOW VISIBILITY CONDITION-->
+
+	<control>
+		<description>DUMMY CONTROLL FbOR WINDOW VISIBILITY CONDITION</description>
+		<type>label</type>
+		<id>967421</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1</width>
+	</control>
+	<controls>
+
+		<control>
+			<description>Visibile when filtering by watched flag. Only unwatched movies are listed.</description>
+			<type>label</type>
+			<id>8</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visibile when the currently selected movie has been watched</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>-50</posX>			
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visibile when filtering by remote control searching.</description>
+			<type>label</type>
+			<id>10</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>	
+
+		<control>
+			<description>Visibile when Filtering is enabled</description>
+			<type>image</type>
+			<id>17</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+
+		<!-- Some properties are still unitialised when intially loading a large collection -->
+		<control>
+			<description>Visibile when MovingPictures Initalising</description>
+			<type>label</type>
+			<id>9001</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+			<visible>string.starts(#MovingPictures.CurrentNode.name,#MovingPictures.)</visible>
+		</control>	
+
+		<control>
+			<description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>#MovingPictures.Backdrop</texture>	  
+			<animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>  
+			<animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+			<!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above
+           defines for conditional visibility if you dont want to use fan-art only specific views. -->
+		</control>
+
+		<control>
+			<description>Alternate Movie Backdrop - Toggles Load with Component 1 for animations on visibiltiy</description>
+			<type>image</type>
+			<id>11</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>#MovingPictures.Backdrop2</texture>
+			<animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+			<!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above
+           defines for conditional visibility if you dont want to use fan-art only specific views. -->
+		</control>	
+
+		<control>
+			<description>Dummy Label for fanart</description>
+			<type>label</type>
+			<id>100</id>
+			<posX>-600</posX>
+			<posY>0</posY>
+			<width>10</width>
+			<height>10</height>
+			<visible>Control.IsVisible(1)</visible>
+		</control>
+
+		<control>
+			<description>Dummy Label for Cover</description>
+			<type>button</type>
+			<id>69</id>
+			<posX>-600</posX>
+			<posY>0</posY>
+			<ondown>50</ondown>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>50</onup>
+			<width>10</width>
+			<height>10</height>
+			<visible>facadeview.list+Control.IsVisible(50)</visible>
+		</control>	
+
+		<!--Imported Facades-->
+		<import>movingpictures.details.xml</import>	  	
+
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>background.png</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+		</control>			
+
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.logo.png</texture>
+			<visible>Control.IsVisible(51)|[Control.IsVisible(50)+!facadeview.list]</visible>
+		</control>	
+		<control>
+			<description>overlay image</description>
+			<type>image</type>
+			<id>9789671</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.logo.list.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)</visible>
+		</control>	
+
+
+		<control>
+			<description>Horizon Bg - Filmstrip</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>378</posY>
+			<width>1280</width>
+			<height>10</height>
+			<texture>horizon.png</texture>
+			<visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
+		</control>
+
+		<!-- NO MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>defaultposter.png</texture>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia+!control.hasthumb(60)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>11</posX>
+			<posY>492</posY>
+			<width>149</width>
+			<height>217</height>
+			<texture>#MovingPictures.Coverart</texture>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>482</posY>
+			<width>170</width>
+			<height>242</height>
+			<texture>poster_frame_rounder_corners.png</texture>	  
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Watched Indicator - UnWatched (new)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>94</posX>
+			<posY>488</posY>
+			<width>69</width>
+			<height>74</height>
+			<texture>new_icon.png</texture>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title shadow </description>
+			<type>label</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>486</posY>
+			<width>660</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>485</posY>
+			<width>660</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	 	
+
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>528</posY>
+			<textureWidth>25</textureWidth>
+			<textureHeight>25</textureHeight>
+			<subitems>
+				<subitem>star_empty.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>      
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>180</posX>
+			<posY>560</posY>
+			<width>700</width>	  
+			<height>155</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-------------------------------</seperator>
+			<font>font14</font>
+			<textalign>left</textalign>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>[facadeview.list|facadeview.filmstrip]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<!-- NO MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<id>0</id>
+			<posX>27</posX>
+			<posY>123</posY>
+			<width>219</width>
+			<height>336</height>
+			<texture>defaultposter.png</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!control.hasthumb(61115)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>61115</id>
+			<posX>27</posX>
+			<posY>123</posY>
+			<width>219</width>
+			<height>336</height>
+			<texture>#MovingPictures.Coverart</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>10</posX>
+			<posY>108</posY>
+			<width>251</width>
+			<height>366</height>
+			<texture>poster_frame_rounder_corners.png</texture>	  
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Watched Indicator - UnWatched (new)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>118</posY>
+			<width>95</width>
+			<height>99</height>
+			<texture>new_icon.png</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!player.hasmedia+!Control.IsVisible(9)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Title shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>11</posX>
+			<posY>486</posY>
+			<width>830</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>485</posY>
+			<width>830</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	 	
+
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>528</posY>
+			<textureWidth>25</textureWidth>
+			<textureHeight>25</textureHeight>
+			<subitems>
+				<subitem>star_empty.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>      
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>10</posX>
+			<posY>560</posY>
+			<width>830</width>	  
+			<height>155</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-------------------------------</seperator>
+			<font>font14</font>
+			<textalign>left</textalign>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<!-- MEDIA IS PLAYING ***************************** -->
+		<control>
+			<description>Title shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>376</posX>
+			<posY>486</posY>
+			<width>470</width>
+			<textcolor>FF333333</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>485</posY>
+			<width>470</width>
+			<textcolor>ffFFFFFF</textcolor>      
+			<font>font22</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	 	
+
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>528</posY>
+			<textureWidth>25</textureWidth>
+			<textureHeight>25</textureHeight>
+			<subitems>
+				<subitem>star_empty.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>      
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>375</posX>
+			<posY>560</posY>
+			<width>470</width>	  
+			<height>155</height>
+			<textcolor>ffFFFFFF</textcolor>
+			<seperator>-------------------------------</seperator>
+			<font>font14</font>
+			<textalign>left</textalign>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>Control.IsVisible(50)+player.hasmedia</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Movie Detail shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>536</posY>
+			<width>480</width>
+			<textcolor>FF333333</textcolor>   
+			<font>font18</font>
+			<label>#SkinTranslation.Translations.MovieDetails.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Movie Detail</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>535</posY>
+			<width>480</width>
+			<textcolor>ffE5F5FF</textcolor>   
+			<font>font18</font>
+			<label>#SkinTranslation.Translations.MovieDetails.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>			
+
+		<control>
+			<description>Year Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>569</posY>
+			<width>480</width>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Year.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+		<control>
+			<description>Year Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>568</posY>
+			<width>480</width>
+			<textcolor>ffcccccc</textcolor>    
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Year.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Year Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>568</posY>
+			<width>235</width>
+			<textcolor>ffFFFFFF</textcolor>
+			<font>font14</font>
+			<label>#MovingPictures.SelectedMovie.year</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Genre Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>594</posY>
+			<width>350</width>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Genre.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Genre Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>593</posY>
+			<width>350</width>
+			<textcolor>ffcccccc</textcolor>        	  
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Genre.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Genre Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>593</posY>
+			<width>235</width>
+			<textcolor>ffFFFFFF</textcolor>      	  
+			<font>font14</font>
+			<label>#MovingPictures.SelectedMovie.genres</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Runtime Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>619</posY>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Runtime.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Runtime Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>618</posY>
+			<textcolor>ffcccccc</textcolor>     
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Runtime.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Runtime Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>618</posY>
+			<width>235</width>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>    
+			<label>#MovingPictures.SelectedMovie.runtime.localized.short</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Label shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>881</posX>
+			<posY>644</posY>
+			<textcolor>FF333333</textcolor>    
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Directors.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>643</posY>
+			<textcolor>ffcccccc</textcolor>     
+			<font>font14</font>
+			<label>#MovingPictures.Translation.Directors.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Director Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>643</posY>
+			<width>235</width>
+			<font>font14</font>
+			<textcolor>ffFFFFFF</textcolor>     
+			<label>#MovingPictures.SelectedMovie.directors</label>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>CERTIFICATION</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>675</posY>
+			<width>180</width>
+			<height>40</height>
+			<keepaspectratio>true</keepaspectratio>	  
+			<texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<import>movingpictures.common.facade.xml</import>	
+
+		<!-- MediaInfo Logos (Details View)-->
+		<control>
+			<description>Video Codecs</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>885</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoCodecs\#MovingPictures.LocalMedia.videocodec.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Video Resolutions</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>943</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoresolution.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Video AspectRatio</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1001</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Audio Codecs</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1059</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\AudioCodecs\#MovingPictures.LocalMedia.audiocodec.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Audio Channels</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1117</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\AudioChannels\#MovingPictures.LocalMedia.audiochannels.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>	
+
+		<control>
+			<description>Subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1175</posX>
+			<posY>482</posY>
+			<width>58</width>
+			<height>34</height>
+			<texture>Logos\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+
+		<!--MENU **********************************************-->
+
+		<import>basichome.menu.xml</import>
+
+		<control>
+			<description>Dummy Basichome Button</description>
+			<type>button</type>
+			<id>12398755</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>-</label>
+			<font>font12</font>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<onup>2</onup>
+			<ondown>2</ondown>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 0</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>30</posX>
+			<posY>68</posY>
+			<width>170</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#MovingPictures.Translation.CycleView.Label</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>15</onleft>
+			<onright>3</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>   
+
+		<control clrtype="Menu">
+			<description>Menu Button 1</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>200</posX>
+			<posY>68</posY>
+			<width>190</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#MovingPictures.Translation.ChangeView.Label ...</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 2</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>420</posX>
+			<posY>68</posY>
+			<width>170</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#MovingPictures.Translation.FilterBy.Label ...</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>3</onleft>
+			<onright>14</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 3</description>
+			<type>button</type>
+			<id>14</id>
+			<posX>620</posX>
+			<posY>68</posY>
+			<width>200</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#MovingPictures.Translation.SortBy.Label: #MovingPictures.Sort.Field</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>4</onleft>
+			<onright>66610</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 5</description>
+			<type>button</type>
+			<id>66610</id>
+			<posX>840</posX>
+			<posY>68</posY>
+			<width>200</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#SkinTranslation.Translations.VideoSettings.Label</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hyperlink>703</hyperlink>
+			<hover>-</hover>
+			<onleft>14</onleft>
+			<onright>15</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 4</description>
+			<type>button</type>
+			<id>15</id>
+			<posX>1080</posX>
+			<posY>68</posY>
+			<width>170</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>#MovingPictures.Translation.ToggleParentalLock.Label</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<!--<disabledcolor>ffffffff</disabledcolor>-->
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>66610</onleft>
+			<onright>2</onright>
+			<onup>61700</onup>
+			<ondown>50</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+		</control>	
+
+		<control>
+			<description>Next Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>1254</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>next.arrow.png</texture>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>				
+		</control>
+
+		<control>
+			<description>Previous Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>previous.arrow.png</texture>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>		
+		</control>
+
+
+
+		<import>common.time.xml</import>	
+		<import>movingpictures.overlays.xml</import>	
+
+		<!--	<control>
+      <description>Total Movies</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>830</posX>
+      <posY>5</posY>
+      <font>font14</font>
+	  <width>650</width>
+	  <textcolor>ffFFFFFF</textcolor>
+	  <align>right</align>
+      <label>Total Movies: #MovingPictures.general.totalmoviecount, Filtered Movies: #MovingPictures.general.filteredmoviecount, Filter: #MovingPictures.Filter.Combined, Category:#MovingPictures.CurrentNode.name</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>Control.IsVisible(50)</visible>
+    </control>	-->
+
+		<control>
+			<description>Working Animation</description>
+			<type>animation</type>
+			<id>13</id>
+			<posX>890</posX>
+			<posY>45</posY>
+			<width>157</width>
+			<height>24</height>
+			<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png;common.waiting.7.png;common.waiting.6.png;common.waiting.5.png;common.waiting.4.png;common.waiting.3.png;common.waiting.2.png</textures>
+			<Duration>0:0:03</Duration>
+			<keepaspectratio>yes</keepaspectratio>		
+		</control>
+
+		<control>
+			<description>Playback Indicator</description>
+			<type>image</type>
+			<id>18</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>black.png</texture>
+			<colordiffuse>50fefaff</colordiffuse>
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>4</posX>
+			<posY>7</posY>
+			<width>37</width>
+			<height>28</height>
+			<texture>MPLogo.png</texture>	  
+		</control>		
+
+		<control>
+			<description>Window Header shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>46</posX>
+			<posY>2</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>FF333333</textcolor>
+			<label>#SkinTranslation.Translations.MovieLibrary.Label</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>
+
+		<control>
+			<description>Window Header</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>1</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>ffcccccc</textcolor>
+			<label>#SkinTranslation.Translations.MovieLibrary.Label</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>	  
+		</control>		
+
+	</controls>
+
+
+</window>

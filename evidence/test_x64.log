@@ -1,0 +1,8 @@
+SHOT C:\OpenCode\CLR\evidence\x64-CLR-Skin_default.png 469584 rc 0
+SKIN [2026-12-20 23:28:35,928] [Log    ] [MPMain   ] [INFO ] - Main: Skin is CLR using theme Skin default
+ERRORS 1 MISSING 4 LOG_LINES 1315
+ERR [2026-12-20 23:28:43,111] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 23:28:44,336] [Log    ] [16       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 23:28:54,393] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:28:59,643] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:29:00,008] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

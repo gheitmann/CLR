@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>34</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<controls>
+ 
+<control>
+  <description>BACKGROUND 0</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>overlay.default.logo.list.png</texture>
+</control>
+
+<control>
+  <description>Dummy Basichome Button</description>
+  <type>button</type>
+  <id>12398755</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <label>-</label>
+  <font>font12</font>
+  <onleft>50</onleft>
+  <onright>50</onright>
+  <onup>50</onup>
+  <ondown>50</ondown>
+</control>
+
+<control>
+  <description>Menu</description>
+  <type>menu</type>
+  <id>50</id>
+  <posY>113</posY>
+  <posX>866</posX>
+  <height>375</height>
+  <width>390</width>
+  <textcolor>ffffffff</textcolor>
+  <textColorNoFocus>ffc9c9c9</textColorNoFocus>
+  <dimColor>0x99ffffff</dimColor>
+  <buttonTextXOff>0</buttonTextXOff>
+  <buttonTextYOff>0</buttonTextYOff>
+  <buttonOffset>0</buttonOffset>
+  <buttonFont>font16</buttonFont>
+  <buttonHeight>30</buttonHeight>
+  <spaceBetweenButtons>2</spaceBetweenButtons>
+  <numberOfButtons>11</numberOfButtons>
+  <textureButtonFocus>-</textureButtonFocus>
+  <textureButtonNoFocus>-</textureButtonNoFocus>
+  <hoverX>0</hoverX>
+  <hoverY>0</hoverY>
+  <hoverWidth>1280</hoverWidth>
+  <hoverHeight>720</hoverHeight>
+  <hoverKeepAspectratio>yes</hoverKeepAspectratio>
+  <scrollTime>120</scrollTime>
+  <scrollTimeMin>50</scrollTimeMin>
+  <textureBackground>-</textureBackground>
+  <onleft>61700</onleft>
+  <onright>61700</onright>
+  <font>font16</font>	
+  <!--<shadowAngle>45</shadowAngle>
+  <shadowDistance>1</shadowDistance>
+  <shadowColor>FF000000</shadowColor>-->
+  <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+  <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</control>
+
+<control>
+  <description>RSS Overlay</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>506</posX>
+  <posY>692</posY>
+  <width>775</width>
+  <height>29</height>
+  <texture>overlay.rss.png</texture>
+</control>
+
+<control>
+  <description>RSS Items</description>
+  <type>fadelabel</type>
+  <id>0</id>
+  <width>790</width>
+  <height>50</height>
+  <posY>694</posY>
+  <posX>540</posX>	
+  <font>font14</font>
+  <textcolor>FFFFFFFF</textcolor>
+  <label>#infoservice.feed.titles</label>
+  <wrapString> :: </wrapString>
+</control>
+
+<import>basichome.menu.xml</import> 
+
+<control>
+  <id>0</id>
+  <type>image</type>
+  <posX>4</posX>
+  <posY>7</posY>
+  <width>37</width>
+  <height>28</height>
+  <texture>MPLogo.png</texture>	  
+</control>
+
+<control>
+  <description>Window Header</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>46</posX>
+  <posY>2</posY>	  
+  <width>400</width>
+  <height>50</height>
+  <align>left</align>
+  <font>font22</font>
+  <textcolor>FF333333</textcolor>
+  <label>#SkinTranslation.Translations.Plugins.Label</label>
+</control>		
+ 
+<control>
+  <description>Window Header</description>
+  <type>label</type>
+  <id>0</id>
+  <posX>45</posX>
+  <posY>1</posY>	  
+  <width>400</width>
+  <height>50</height>
+  <align>left</align>
+  <font>font22</font>
+  <textcolor>ffcccccc</textcolor>
+  <label>#SkinTranslation.Translations.Plugins.Label</label>
+</control>		
+ 
+<import>common.overlays.xml</import>	
+<import>common.time.xml</import>	
+ 
+</controls>
+</window>

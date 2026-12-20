@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+    <!--MovingPicture 1 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345611</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.movingpicture.latest1.title</label>
+        <visible>control.hastext(98345611)</visible>
+    </control>	
+    <control>
+        <description>Latest label</description>
+        <type>image</type>
+        <id>0</id>
+        <type>image</type>
+        <posX>755</posX>
+        <posY>505</posY>
+        <width>31</width>
+        <height>167</height>
+        <texture>label.latest.movies.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345611)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834561</id>
+        <posX>800</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>#fanarthandler.movingpicture.latest1.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345611)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>800</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>defaultposter.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345611)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]+!control.hasthumb(9834561)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>790</posX>
+        <posY>484</posY>
+        <width>148</width>
+        <height>207</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345611)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>
+    <!--MovingPicture 2 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345621</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.movingpicture.latest2.title</label>
+        <visible>control.hastext(98345621)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834562</id>
+        <posX>960</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>#fanarthandler.movingpicture.latest2.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345621)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>960</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>defaultposter.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345621)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]+!control.hasthumb(9834562)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>950</posX>
+        <posY>484</posY>
+        <width>148</width>
+        <height>207</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345621)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>	
+    <!--MovingPicture 3 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345631</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.movingpicture.latest3.title</label>
+        <visible>control.hastext(98345631)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834563</id>
+        <posX>1120</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>#fanarthandler.movingpicture.latest3.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345631)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1120</posX>
+        <posY>493</posY>
+        <width>129</width>
+        <height>186</height>
+        <texture>defaultposter.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345631)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]+!control.hasthumb(9834563)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>1110</posX>
+        <posY>484</posY>
+        <width>148</width>
+        <height>207</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345631)+[control.hasfocus(61703)|control.hasfocus(61803)|control.hasfocus(61704)|control.hasfocus(61804)]</visible>
+    </control>	
+    <!--TVSeries 1 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345511</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.tvseries.latest1.episodeName</label>
+        <visible>control.hastext(98345511)</visible>
+    </control>	
+    <control>
+        <description>Latest label</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>682</posX>
+        <posY>505</posY>
+        <width>31</width>
+        <height>167</height>
+        <texture>label.latest.series.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834551</id>
+        <posX>727</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.tvseries.latest1.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>727</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>default.recording.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]+!control.hasthumb(9834551)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>716</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <control>
+        <description>Series Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>978</posX>
+        <posY>631</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest1.serieName</label>
+        <font>font12</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>	
+    <control>
+        <description>Series Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>977</posX>
+        <posY>630</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest1.serieName</label>
+        <font>font12</font>
+        <textcolor>ffcccccc</textcolor>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>	
+    <control>
+        <description>Episode Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>978</posX>
+        <posY>651</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest1.episodeName</label>
+        <font>font11</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <control>
+        <description>Episode Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>977</posX>
+        <posY>650</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest1.episodeName</label>
+        <font>font11</font>
+        <textcolor>ff99A4B2</textcolor>
+        <visible>control.isvisible(98345511)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <!--TVSeries 2 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345521</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.tvseries.latest2.episodeName</label>
+        <visible>control.hastext(98345521)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834552</id>
+        <posX>1004</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.tvseries.latest2.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1004</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>default.recording.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]+!control.hasthumb(9834552)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>993</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>		
+    <control>
+        <description>Series Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1255</posX>
+        <posY>631</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest2.serieName</label>
+        <font>font12</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>	
+    <control>
+        <description>Series Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1254</posX>
+        <posY>630</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest2.serieName</label>
+        <font>font12</font>
+        <textcolor>ffcccccc</textcolor>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>	
+    <control>
+        <description>Episode Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1255</posX>
+        <posY>651</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest2.episodeName</label>
+        <font>font11</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <control>
+        <description>Episode Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1254</posX>
+        <posY>650</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvseries.latest2.episodeName</label>
+        <font>font11</font>
+        <textcolor>ff99A4B2</textcolor>
+        <visible>control.isvisible(98345521)+[control.hasfocus(61709)|control.hasfocus(61809)]</visible>
+    </control>
+    <!--Picture 1 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345711</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.picture.latest1.filename</label>
+        <visible>control.hastext(98345711)</visible>
+    </control>	
+    <control>
+        <description>Latest label</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>682</posX>
+        <posY>499</posY>
+        <width>31</width>
+        <height>180</height>
+        <texture>label.latest.pictures.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345711)+[control.hasfocus(61700)|control.hasfocus(61800)]</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834571</id>
+        <posX>727</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.picture.latest1.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345711)+[control.hasfocus(61700)|control.hasfocus(61800)]</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>716</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345711)+[control.hasfocus(61700)|control.hasfocus(61800)]</visible>
+    </control>
+    <!--Picture 2 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345721</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.picture.latest2.filename</label>
+        <visible>control.hastext(98345721)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834572</id>
+        <posX>1004</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.picture.latest2.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345721)+[control.hasfocus(61700)|control.hasfocus(61800)]</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>993</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345721)+[control.hasfocus(61700)|control.hasfocus(61800)]</visible>
+    </control>	
+    <!--Music 1 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345811</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.music.latest1.artist</label>
+        <visible>control.hastext(98345811)</visible>
+    </control>	
+    <control>
+        <description>Latest label</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>638</posX>
+        <posY>505</posY>
+        <width>31</width>
+        <height>167</height>
+        <texture>label.latest.music.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345811)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834581</id>
+        <posX>684</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>#fanarthandler.music.latest1.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345811)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>684</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>nothumb.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345811)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]+!control.hasthumb(9834581)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>670</posX>
+        <posY>484</posY>
+        <width>209</width>
+        <height>205</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345811)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>
+    <!--Music 2 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345821</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.music.latest2.artist</label>
+        <visible>control.hastext(98345821)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834582</id>
+        <posX>884</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>#fanarthandler.music.latest2.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345821)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>884</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>nothumb.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345821)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]+!control.hasthumb(9834582)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>870</posX>
+        <posY>484</posY>
+        <width>209</width>
+        <height>205</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345821)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>	
+    <!--Music 3 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345831</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.music.latest2.artist</label>
+        <visible>control.hastext(98345831)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834583</id>
+        <posX>1084</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>#fanarthandler.music.latest3.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345831)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1084</posX>
+        <posY>493</posY>
+        <width>183</width>
+        <height>183</height>
+        <texture>nothumb.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345831)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]+!control.hasthumb(9834583)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>1070</posX>
+        <posY>484</posY>
+        <width>209</width>
+        <height>205</height>
+        <texture>poster_frame_rounder_corners.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345831)+[control.hasfocus(61701)|control.hasfocus(61801)|control.hasfocus(61702)|control.hasfocus(61802)]</visible>
+    </control>
+    <!--TV Recordings 1 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345911</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.tvrecordings.latest1.title</label>
+        <visible>control.hastext(98345911)</visible>
+    </control>	
+    <control>
+        <description>Latest label</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>682</posX>
+        <posY>505</posY>
+        <width>31</width>
+        <height>167</height>
+        <texture>label.latest.recordings.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834591</id>
+        <posX>727</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.tvrecordings.latest1.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>727</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>default.recording.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]+!control.hasthumb(9834591)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>716</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <control>
+        <description>Program Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>978</posX>
+        <posY>631</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest1.title</label>
+        <font>font12</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>	
+    <control>
+        <description>Program Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>977</posX>
+        <posY>630</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest1.title</label>
+        <font>font12</font>
+        <textcolor>ffcccccc</textcolor>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>	
+    <control>
+        <description>Program Genre Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>978</posX>
+        <posY>651</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest1.genre</label>
+        <font>font11</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <control>
+        <description>Program Genre Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>977</posX>
+        <posY>650</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest1.genre</label>
+        <font>font11</font>
+        <textcolor>ff99A4B2</textcolor>
+        <visible>control.isvisible(98345911)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <!--TV Recordings 2 ******************************************************-->
+    <control>
+        <description>Dummy label</description>
+        <type>label</type>
+        <id>98345921</id>
+        <posX>2000</posX>
+        <posY>0</posY>
+        <width>1</width>
+        <label>#fanarthandler.tvrecordings.latest2.title</label>
+        <visible>control.hastext(98345921)</visible>
+    </control>	
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>9834592</id>
+        <posX>1004</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>#fanarthandler.tvrecordings.latest2.thumb</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <control>
+        <description>Cover Art</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1004</posX>
+        <posY>502</posY>
+        <width>257</width>
+        <height>169</height>
+        <keepaspectratio>yes</keepaspectratio>	  
+        <zoom>yes</zoom>
+        <zoomfromtop>yes</zoomfromtop>	  
+        <centered>yes</centered>
+        <texture>default.recording.png</texture>
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]+!control.hasthumb(9834592)</visible>
+    </control>
+    <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>993</posX>
+        <posY>494</posY>
+        <width>317</width>
+        <height>213</height>
+        <texture>episode.frame.png</texture>	  
+        <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>		
+    <control>
+        <description>Program Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1256</posX>
+        <posY>631</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest2.title</label>
+        <font>font12</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>	
+    <control>
+        <description>Program Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1255</posX>
+        <posY>630</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest2.title</label>
+        <font>font12</font>
+        <textcolor>ffcccccc</textcolor>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>	
+    <control>
+        <description>Program Genre Label Shadow</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1256</posX>
+        <posY>651</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest2.genre</label>
+        <font>font11</font>
+        <textcolor>FF000000</textcolor>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+    <control>
+        <description>Program Genre Label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>1255</posX>
+        <posY>650</posY>
+        <width>270</width>
+        <align>right</align>
+        <label>#fanarthandler.tvrecordings.latest2.genre</label>
+        <font>font11</font>
+        <textcolor>ff99A4B2</textcolor>
+        <visible>control.isvisible(98345921)+[control.hasfocus(61706)|control.hasfocus(61806)|control.hasfocus(61707)|control.hasfocus(61807)|control.hasfocus(61708)|control.hasfocus(61808)]</visible>
+    </control>
+
+</controls>
+</window>

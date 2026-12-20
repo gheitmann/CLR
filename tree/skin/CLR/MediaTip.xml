@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7980</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>    
+	<define>#header.label:MediaTip</define>
+	<define>#header.hover:hover_my plugins.png</define>
+	<define>#header.BG.overlay:overlay.default.png</define>
+	<define>#header.BG.colordiffuse:ffffffff</define>
+	<controls>
+
+		<control>
+			<description>music overlay image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>overlay.default.solid.png</texture>	  
+		</control>
+
+
+		<!--MENU **********************************************-->
+
+		<import>basichome.menu.xml</import>
+
+		<control>
+			<description>Dummy Basichome Button</description>
+			<type>button</type>
+			<id>12398755</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>-</label>
+			<font>font14</font>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<onup>2</onup>
+			<ondown>2</ondown>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 0</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>30</posX>
+			<posY>68</posY>
+			<width>300</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label/>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>5</onleft>
+			<onright>3</onright>
+			<onup>61700</onup>
+			<ondown>3</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 1</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>360</posX>
+			<posY>68</posY>
+			<width>200</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label>Refresh</label>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>61700</onup>
+			<ondown>4</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 2</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>600</posX>
+			<posY>68</posY>
+			<width>200</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label/>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>61700</onup>
+			<ondown>5</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control clrtype="Menu">
+			<description>Menu Button 3</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>850</posX>
+			<posY>68</posY>
+			<width>200</width>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<label/>
+			<textcolor>ffffffff</textcolor>
+			<colordiffuse>ffffffff</colordiffuse>
+			<textcolorNoFocus>90cccccc</textcolorNoFocus>
+			<font>font16BC</font>
+			<hover>-</hover>
+			<onleft>4</onleft>
+			<onright>2</onright>
+			<onup>61700</onup>
+			<ondown>2</ondown>
+			<animation effect="fade" time="450" acceleration="-0.9" reversible="false">visiblechange</animation>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(12398755)+!Control.IsVisible(12398756)</visible>
+		</control>
+
+		<control>
+			<description>Next Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>1254</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>next.arrow.png</texture>
+			<visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)</visible>
+		</control>
+
+		<control>
+			<description>Previous Button</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>74</posY>
+			<width>26</width>
+			<height>28</height>
+			<texture>previous.arrow.png</texture>
+			<visible>Control.HasFocus(50)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)</visible>
+		</control>
+
+
+
+		<control>
+			<id>1</id>
+			<description>Music Headline</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>110</posY>
+			<label>#MediaTip.MusicHeadline</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>Music Directory Name/Size Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>128</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Directory:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Music Directory Name/Size Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>128</posY>
+			<font>font14</font>
+			<label>#MediaTip.MusicDirectoryName (#MediaTip.MusicDirectorySize)</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Music File Count Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>150</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Files:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Music File Count Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>150</posY>
+			<font>font14</font>
+			<label>#MediaTip.MusicDirectoryFileCount</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Videos Headline</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>185</posY>
+			<label>#MediaTip.VideoHeadline</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Video Directory Name/Size Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>203</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Directory:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Video Directory Name/Size Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>203</posY>
+			<font>font14</font>
+			<label>#MediaTip.VideoDirectoryName (#MediaTip.VideoDirectorySize)</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Video File Count Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>225</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Files:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Video File Count Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>225</posY>
+			<font>font14</font>
+			<label>#MediaTip.VideoDirectoryFileCount</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Picture Headline</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>260</posY>
+			<label>#MediaTip.PictureHeadline</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Picture Directory Name/Size Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>278</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Directory:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Picture Directory Name/Size Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>278</posY>
+			<font>font14</font>
+			<label>#MediaTip.PictureDirectoryName (#MediaTip.PictureDirectorySize)</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Picture File Count Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>300</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Files:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Picture File Count Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>300</posY>
+			<font>font14</font>
+			<label>#MediaTip.PictureDirectoryFileCount</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>Additional #1 Headline</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>335</posY>
+			<label>#MediaTip.AdditionalDirectory0Headline</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory0Headline,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #1 Directory Name/Size Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>353</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Directory:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory0Name,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #1 Directory Name/Size Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>353</posY>
+			<font>font14</font>
+			<label>#MediaTip.AdditionalDirectory0Name (#MediaTip.AdditionalDirectory0Size)</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory0Name,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #1 File Count Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>375</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Files:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory0FileCount,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #1 File Count Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>375</posY>
+			<font>font14</font>
+			<label>#MediaTip.AdditionalDirectory0FileCount</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory0FileCount,)</visible>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>Additional #2 Headline</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>410</posY>
+			<label>#MediaTip.AdditionalDirectory1Headline</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory1Headline,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #2 Directory Name/Size Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>428</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Directory:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory1Name,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #2 Directory Name/Size Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>428</posY>
+			<font>font14</font>
+			<label>#MediaTip.AdditionalDirectory1Name (#MediaTip.AdditionalDirectory1Size)</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory1Name,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #2 File Count Label</description>
+			<type>label</type>
+			<posX>26</posX>
+			<posY>450</posY>
+			<width>120</width>
+			<font>font14</font>
+			<textcolor>ff808080</textcolor>
+			<label>Files:</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory1FileCount,)</visible>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Additional #2 File Count Value</description>
+			<type>label</type>
+			<posX>153</posX>
+			<posY>450</posY>
+			<font>font14</font>
+			<label>#MediaTip.AdditionalDirectory1FileCount</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<visible>!string.equals(#MediaTip.AdditionalDirectory1FileCount,)</visible>
+		</control>
+
+		<import>common.overlays.xml</import>
+		<import>common.time.xml</import>
+
+		<control>
+			<id>0</id>
+			<type>image</type>
+			<posX>4</posX>
+			<posY>7</posY>
+			<width>37</width>
+			<height>28</height>
+			<texture>MPLogo.png</texture>	  
+		</control>	
+
+		<control>
+			<description>Window Header Shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>46</posX>
+			<posY>2</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>FF333333</textcolor>
+			<label>MediaInfo</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>			
+
+		<control>
+			<description>Window Header</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>1</posY>	  
+			<width>400</width>
+			<height>50</height>
+			<align>left</align>
+			<font>font22</font>
+			<textcolor>ffcccccc</textcolor>
+			<label>MediaInfo</label>
+			<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>			  	  
+		</control>	
+
+	</controls>
+</window>
