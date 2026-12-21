@@ -93,7 +93,7 @@
   <posX>540</posX>	
   <font>font14</font>
   <textcolor>FFFFFFFF</textcolor>
-  <label>#infoservice.feed.titles</label>
+  <label>#WorldNews.NewsTicker</label>
   <wrapString> :: </wrapString>
 </control>
 

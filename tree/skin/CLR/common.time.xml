@@ -37,7 +37,7 @@
 			<width>600</width>
 			<textcolor>FF333333</textcolor>
 			<font>font13</font>
-			<label>#infoservice.weather.today.temp - #infoservice.weather.today.condition</label>
+			<label>#WorldWeather.TodayTemperature - #WorldWeather.TodayCondition</label>
 			<align>right</align>
 		</control>
 
@@ -50,7 +50,7 @@
 			<width>600</width>
 			<textcolor>ffffffff</textcolor>
 			<font>font13</font>
-			<label>#infoservice.weather.today.temp - #infoservice.weather.today.condition</label>
+			<label>#WorldWeather.TodayTemperature - #WorldWeather.TodayCondition</label>
 			<align>right</align>
 		</control>	
 

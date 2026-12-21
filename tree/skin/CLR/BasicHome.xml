@@ -304,7 +304,7 @@
   <posY>0</posY>
   <width>1280</width>
   <height>720</height>
-  <texture>Animations//weatherbg//#infoservice.weather.today.img.small.filenamewithoutext//weather.jpg</texture>
+  <texture>Animations//weatherbg//#WorldWeather.TodayIconNumber//weather.jpg</texture>
   <visible>[Control.HasFocus(61710)|Control.HasFocus(61810)|Control.HasFocus(73071091)]</visible>
   <animation effect="fade" time="850">VisibleChange</animation>
 </control>
@@ -343,7 +343,7 @@
   <posX>540</posX>	
   <font>font14</font>
   <textcolor>FFFFFFFF</textcolor>
-  <label>#infoservice.feed.titles</label>
+  <label>#WorldNews.NewsTicker</label>
   <wrapString> :: </wrapString>
   <animation effect="fade" time="250" delay="450">WindowOpen</animation>
 </control>
@@ -362,7 +362,7 @@
   <label>6030</label>
   <font>font14</font>
   <textcolor>ffffffff</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -373,8 +373,8 @@
   <posY>505</posY>
   <width>80</width>
   <height>80</height>
-  <texture>WeatherBg/128/#infoservice.weather.today.img.big.filenamewithext</texture>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <texture>WeatherBg/128/#WorldWeather.TodayIconNumber.jpg</texture>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -385,10 +385,10 @@
   <posY>600</posY>
   <width>185</width>
   <align>center</align>
-  <label>#infoservice.weather.today.temp</label>
+  <label>#WorldWeather.TodayTemperature</label>
   <textcolor>ffffffff</textcolor>
   <font>font16</font>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -400,7 +400,7 @@
   <label>402</label>
   <font>font11</font>
   <textcolor>ffcccccc</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -409,11 +409,11 @@
   <id>0</id>
   <posX>1270</posX>
   <posY>615</posY>
-  <label>#infoservice.weather.today.feelsliketemp</label>
+  <label>#WorldWeather.TodayTemperatureFeelsLike</label>
   <font>font11</font>
   <align>right</align>
   <textcolor>ffffffff</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -425,7 +425,7 @@
   <label>406</label>
   <font>font11</font>
   <textcolor>ffcccccc</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -434,11 +434,11 @@
   <id>0</id>
   <posX>1270</posX>
   <posY>638</posY>
-  <label>#infoservice.weather.today.humidity</label>
+  <label>#WorldWeather.TodayHumidity</label>
   <font>font11</font>
   <align>right</align>
   <textcolor>ffffffff</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
@@ -450,7 +450,7 @@
   <label>403</label>
   <font>font11</font>
   <textcolor>ffcccccc</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>		
 
 <control>
@@ -459,11 +459,11 @@
   <id>0</id>
   <posX>1270</posX>
   <posY>661</posY>
-  <label>#infoservice.weather.today.uvindex</label>
+  <label>n/a</label>
   <font>font11</font>
   <align>right</align>
   <textcolor>ffffffff</textcolor>
-  <visible>plugin.isenabled(InfoService)+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
+  <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[control.hasfocus(61710)|control.hasfocus(61810)]</visible>
 </control>
 
 <control>
