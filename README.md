@@ -8,13 +8,13 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `CLR-1.1.2.0-MP139.mpe1`, 33,993,473 bytes, 1,554 files |
+| Package | `CLR-1.1.3.0-MP139.mpe1`, 49,261,745 bytes, 2,081 files |
 | Extension GUID | `792449bb-88b9-4cd7-87fc-a303b3f24bdc` |
-| SHA-256 | `f43e29b190f942543f16e86d14ee93a82b16752b7ac0d651e4019b65e10083bc` |
-| Version | 1.1.0.999 |
+| SHA-256 | `eaff3ee41659c64b91a00b6880b3c29f839cdeade15703ff97125f76726ca207` |
+| Version | 1.1.3.0 |
 | Source | Original CLR 1.1.0.0 package (link_id=20) |
-| Static audit | 315 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts |
-| Client test | x64 and x86: `Main: Skin is CLR using theme Skin default`; Basic Home renders horizontal menu (Photos selected), clock, background, WorldWeather data and WorldNews ticker; no unresolved # placeholder text because the legacy plugin is not bundled |
+| Static audit | 510 skin XML files, 0 parse errors in 194 added plugin layouts, 1 unresolved import `common.overlay.xml` (not carried by CLR; no runtime skin error) |
+| Client test | x64 and x86 portable clients, skin package alone: 56/56 plugin windows open, 0 skin errors; 4 plugins log missing control ids from CLR's own older layouts (MPEIPlugin, MyEmulators, MyPrograms, ShowTimes) |
 
 ## Port changes
 
@@ -35,10 +35,16 @@ window skins.
   (unknown control in 1.39).
 - Basic Home/common time: replaced retired InfoService weather/feed placeholders with
   WorldWeather and WorldNews properties.
+- Plugin ownership: 527 plugin layouts and media (from 50 plugin packages, 599
+  entries for CLR: 15 already present, 57 divergent existing files kept) are now
+  shipped by the skin package. `movingpictures.xml` and `TVSeries.xml` adopted
+  the plugins' invisible compatibility stub controls; the CLR designs were kept.
+  Plugins that still log missing control ids against CLR's own older layouts keep
+  their own layouts until the skin layouts define those controls.
 
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`CLR-1.1.1.0-MP139.mpe1`, then select **CLR** in the skin settings.
+`CLR-1.1.3.0-MP139.mpe1`, then select **CLR** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
