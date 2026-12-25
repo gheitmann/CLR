@@ -8,13 +8,13 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `CLR-1.1.3.0-MP139.mpe1`, 49,261,745 bytes, 2,081 files |
+| Package | `CLR-1.1.3.1-MP139.mpe1`, 49,261,872 bytes, 2,081 files |
 | Extension GUID | `792449bb-88b9-4cd7-87fc-a303b3f24bdc` |
-| SHA-256 | `eaff3ee41659c64b91a00b6880b3c29f839cdeade15703ff97125f76726ca207` |
-| Version | 1.1.3.0 |
+| SHA-256 | `e7ff219d45be5a13b1c981974090c264fd62053b54f3084a27404acccdda8e07` |
+| Version | 1.1.3.1 |
 | Source | Original CLR 1.1.0.0 package (link_id=20) |
 | Static audit | 510 skin XML files, 0 parse errors in 194 added plugin layouts, 1 unresolved import `common.overlay.xml` (not carried by CLR; no runtime skin error) |
-| Client test | x64 and x86 portable clients, skin package alone: 56/56 plugin windows open, 0 skin errors; 4 plugins log missing control ids from CLR's own older layouts (MPEIPlugin, MyEmulators, MyPrograms, ShowTimes) |
+| Client test | x64 and x86 portable clients, skin package alone: 56/56 plugin windows open, 0 skin errors; 3 plugins log missing control ids from CLR's own older layouts (MPEIPlugin, MyPrograms, ShowTimes) |
 
 ## Port changes
 
@@ -41,10 +41,13 @@ window skins.
   the plugins' invisible compatibility stub controls; the CLR designs were kept.
   Plugins that still log missing control ids against CLR's own older layouts keep
   their own layouts until the skin layouts define those controls.
+- 1.1.3.1: `myEmulators.xml` carries the invisible MyEmulators compatibility
+  stub control 9 (`headerText`) from the plugin layout; MyEmulators no longer
+  logs a missing control id for CLR.
 
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`CLR-1.1.3.0-MP139.mpe1`, then select **CLR** in the skin settings.
+`CLR-1.1.3.1-MP139.mpe1`, then select **CLR** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
