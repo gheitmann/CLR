@@ -545,7 +545,7 @@ This file should contain the facade view
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_general.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated G)</visible>
                   </control>
                   <control>
@@ -555,7 +555,7 @@ This file should contain the facade view
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_pg.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated PG)+!string.contains(#mpaarating, Rated PG-13)</visible>
                   </control>
                   <control>
@@ -565,7 +565,7 @@ This file should contain the facade view
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_pg13.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated PG-13)</visible>
                   </control>
                   <control>
@@ -575,7 +575,7 @@ This file should contain the facade view
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_restricted.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated R)</visible>
                   </control>
                   <control>
@@ -585,7 +585,7 @@ This file should contain the facade view
                     <posY>325</posY>
                     <width>210</width>
                     <keepaspectratio>yes</keepaspectratio>
-                    <texture>logos/mpaa/large/mpaa_nc17.png</texture>
+                    <texture>-</texture>
                     <visible>string.contains(#mpaarating, Rated NC-17)</visible>
                   </control>
 
