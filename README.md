@@ -97,3 +97,12 @@ MediaPortal 1.39 skin layout fix.
 * Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
 * Package 1.1.3.11 rebuilt with the added payload member; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
+
+## MediaPortal 1.39 REVIEW baseline fixes (1.1.3.12)
+
+MediaPortal 1.39 skin fixes.
+
+* Add complete WorldWeather.xml layout (window 7977) with the contract controls and view panels bound to #WorldWeather.View / #WorldWeather.ConditionView, so Left/Right and Up/Down visibly switch views.
+* File Explorer_main.xml: defaultcontrol 1 pointed at a non-existing control; set to the left file list (control 3).
+* Package 1.1.3.12 rebuilt with the replaced/added payload members; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86).
