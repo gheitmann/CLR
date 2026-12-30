@@ -130,7 +130,7 @@
 		<control>
 			<description>music overlay image</description>
 			<type>image</type>
-			<id>9789671</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1280</width>

@@ -16,7 +16,7 @@
 			<posY>0</posY>
 			<width>1280</width>
 			<height>720</height>
-			<texture>background_default.png</texture>
+			texturebackground_default.pngbackground_default.png
 			<animation effect="fade" time="200" delay="200">windowopen</animation>
 		</control>
 
@@ -27,7 +27,7 @@
 			<posY>0</posY>
 			<width>1280</width>
 			<height>720</height>			
-			<texture>menu_configuration_bg.png</texture>		
+			texturemenu_configuration_bg.pngmenu_configuration_bg.png		
 			<animation effect="fade" time="200" delay="200">windowopen</animation>
 		</control>  	
 

@@ -16,7 +16,7 @@
 			<posY>0</posY>
 			<width>1280</width>
 			<height>720</height>
-			<texture>background_default.png</texture>
+			texturebackground_default.pngbackground_default.png
 		</control>
 
 		<control>
@@ -159,7 +159,7 @@
 			<control>
 				<description>Level</description>
 				<type>label</type>
-				<id>204</id>
+				<id>0</id>
 				<posX>320</posX>
 				<posY>555</posY>
 				<width>288</width>
@@ -196,7 +196,7 @@
 			<control>
 				<description>Highscore: label</description>
 				<type>label</type>
-				<id>205</id>
+				<id>0</id>
 				<posX>40</posX>
 				<posY>640</posY>
 				<label>19008</label>
@@ -207,7 +207,7 @@
 			<control>
 				<description>Highscore</description>
 				<type>label</type>
-				<id>206</id>
+				<id>0</id>
 				<posX>320</posX>
 				<posY>640</posY>
 				<width>288</width>
@@ -239,7 +239,7 @@
 				<onright>10</onright>
 				<onup>10</onup>
 				<ondown>10</ondown>
-				<texture>no99.png</texture>
+				
 				<texturefocus>no99.png</texturefocus>
 				<textureLeft>tetris\guide.png</textureLeft>
 				<textureRight>tetris\guide.png</textureRight>

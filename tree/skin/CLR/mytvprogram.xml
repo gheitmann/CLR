@@ -385,7 +385,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>fadelabel</type>
-			<id>13</id>
+			<id>0</id>
 			<posX>375</posX>
 			<posY>485</posY>	  
 			<textcolor>ffFFFFFF</textcolor>    

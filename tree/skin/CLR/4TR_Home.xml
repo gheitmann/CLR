@@ -368,7 +368,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>label</type>
-			<id>13</id>
+			<id>0</id>
 			<posX>100</posX>
 			<posY>485</posY>
 			<width>850</width>
@@ -383,7 +383,7 @@
 		<control>
 			<description>Current Channelname</description>
 			<type>label</type>
-			<id>13</id>
+			<id>0</id>
 			<posX>100</posX>
 			<posY>528</posY>
 			<width>600</width>

@@ -103,7 +103,7 @@
 		<control>
 			<description>overlay image</description>
 			<type>image</type>
-			<id>9789671</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1280</width>
@@ -114,7 +114,7 @@
 		<control>
 			<description>overlay image</description>
 			<type>image</type>
-			<id>9789671</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1280</width>
@@ -426,7 +426,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>fadelabel</type>
-			<id>13</id>
+			<id>0</id>
 			<label>#TV.Scheduled.Title</label>
 			<posX>375</posX>
 			<posY>485</posY>	  
@@ -487,7 +487,7 @@
 		<control>
 			<description>Current Channel Thumb</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>10</posX>
 			<posY>525</posY>	  
 			<width>50</width>
@@ -501,7 +501,7 @@
 		<control>
 			<description>Current program title shadow</description>
 			<type>fadelabel</type>
-			<id>13</id>
+			<id>0</id>
 			<label>#TV.Scheduled.Title</label>
 			<posX>11</posX>
 			<posY>486</posY>	  
@@ -515,7 +515,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>fadelabel</type>
-			<id>13</id>
+			<id>0</id>
 			<label>#TV.Scheduled.Title</label>
 			<posX>10</posX>
 			<posY>485</posY>	  
@@ -530,7 +530,7 @@
 		<control>
 			<description>Current program time</description>
 			<type>label</type>
-			<id>14</id>
+			<id>0</id>
 			<label>#TV.Scheduled.Time</label>
 			<posX>75</posX>
 			<posY>525</posY>
@@ -545,7 +545,7 @@
 		<control>
 			<description>channel</description>
 			<type>label</type>
-			<id>17</id>
+			<id>0</id>
 			<posX>75</posX>
 			<posY>550</posY>
 			<width>600</width>

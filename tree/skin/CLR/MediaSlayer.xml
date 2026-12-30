@@ -335,7 +335,7 @@
 		</control>
 		<control>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>340</posX>
 			<posY>175</posY>
 			<width>470</width>

@@ -561,7 +561,7 @@
 				<posY>37</posY>
 				<width>240</width>
 				<height>34</height>
-				<texture>drop_down_menu_bg.png</texture>  
+				texturedrop_down_menu_bg.pngdrop_down_menu_bg.png  
 				<animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="510,37" time="550" reversible="false">visiblechange</animation> 
 				<visible>Control.HasFocus(7307101)|Control.HasFocus(2)</visible>
 			</control>
@@ -599,7 +599,7 @@
 				<posY>37</posY>
 				<width>240</width>
 				<height>94</height>
-				<texture>drop_down_menu_bg.png</texture>
+				texturedrop_down_menu_bg.pngdrop_down_menu_bg.png
 				<animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="710,37" time="550" reversible="false">visiblechange</animation> 
 				<visible>Control.HasFocus(7307102)|Control.HasFocus(20)|Control.HasFocus(22)|Control.HasFocus(23)</visible>
 			</control>    
@@ -667,7 +667,7 @@
 				<posY>37</posY>
 				<width>240</width>
 				<height>64</height>
-				<texture>drop_down_menu_bg.png</texture>   
+				texturedrop_down_menu_bg.pngdrop_down_menu_bg.png   
 				<animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="910,37" time="550" reversible="false">visiblechange</animation> 
 				<visible>Control.HasFocus(7307103)|Control.HasFocus(16)|Control.HasFocus(18)</visible>
 			</control>    
@@ -724,7 +724,7 @@
 			<posY>-2</posY>
 			<width>944</width>
 			<height>35</height>
-			<texture>clock_menu_bg.png</texture>
+			textureclock_menu_bg.pngclock_menu_bg.png
 		</control>
 		<!-- Menu END -->
 
