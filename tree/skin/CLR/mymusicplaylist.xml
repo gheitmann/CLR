@@ -38,7 +38,7 @@
 
 		<control>
 			<description>music background image</description>
-			<id>0</id>
+			<id>50</id>
 			<type>multiimage</type>
 			<posX>0</posX>
 			<posY>0</posY>
