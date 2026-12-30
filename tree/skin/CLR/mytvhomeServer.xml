@@ -441,7 +441,7 @@
 		<control>
 			<description>Current program title shadow</description>
 			<type>label</type>
-			<id>13</id>
+			<id>0</id>
 			<posX>101</posX>
 			<posY>486</posY>
 			<width>850</width>
@@ -456,7 +456,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>label</type>
-			<id>13</id>
+			<id>0</id>
 			<posX>100</posX>
 			<posY>485</posY>
 			<width>850</width>
