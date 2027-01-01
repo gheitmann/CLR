@@ -1,5 +1,13 @@
 # CLR for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/clr
+- Original author(s): cul8er
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **CLR** (2Level) skin (1.1.0.0 by cul8er) to MediaPortal
 1.39, x86 and x64. CLR is a 1280x720 skin with its Basic Home menu and plugin
 window skins.
