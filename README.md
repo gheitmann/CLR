@@ -16,10 +16,10 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `CLR-1.1.3.3-MP139.mpe1`, 49,261,983 bytes, 2,081 files |
+| Package | `CLR-1.1.3.12-MP139.mpe1`, 49,264,777 bytes, 2,083 files |
 | Extension GUID | `792449bb-88b9-4cd7-87fc-a303b3f24bdc` |
-| SHA-256 | `53285afed24ecd0b963fd952fcc6f4b18a7a019e58683c406a1a0d33512b3410` |
-| Version | 1.1.3.3 |
+| SHA-256 | `788b146a721df19c23e407e6e5025f7bd3c049095b05f7e4cabfe59a79590392` |
+| Version | 1.1.3.12 |
 | Source | Original CLR 1.1.0.0 package (link_id=20) |
 | Static audit | 510 skin XML files, 0 parse errors in 194 added plugin layouts, 1 unresolved import `common.overlay.xml` (not carried by CLR; no runtime skin error) |
 | Client test | x64 and x86 portable clients, skin package alone: 56/56 plugin windows open, 0 skin errors; 3 plugins log missing control ids from CLR's own older layouts (MPEIPlugin, MyPrograms, ShowTimes) |
